@@ -1,87 +1,73 @@
 #!/usr/bin/env python3
-"""Ringette public-page diagnostics. Do not record credentials or response bodies."""
+"""Read-only match page inspection; no player names or private payloads saved."""
 import asyncio
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.async_api import async_playwright
 
-OUT = Path('diagnostiikka_tulokset')
-OUT.mkdir(exist_ok=True)
-URLS = {
-    'D_ES_groups': 'https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups',
-    'D_ES_stars': 'https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars',
-    'sarjat': 'https://tulospalvelu.ringette.fi/category',
-}
+BASE = 'https://tulospalvelu.ringette.fi'
+OUTPUT = Path('ottelut_diagnostiikka_tulokset')
+OUTPUT.mkdir(parents=True, exist_ok=True)
+MATCHES = {'ES_581075': '581075', 'ES_581078': '581078', 'ES_581079': '581079', 'ES_583005': '583005'}
 
 def safe_path(url):
-    parsed = urlsplit(url)
-    if parsed.scheme != 'https' or parsed.hostname != 'tulospalvelu.ringette.fi':
-        return None
-    return parsed.path[:250]
+    p = urlsplit(url)
+    return p.path[:180] if p.hostname == 'tulospalvelu.ringette.fi' else None
+
+async def inspect(page, name, url):
+    result = {'match_id': name.split('_')[-1], 'tested_url_path': safe_path(url),
+              'requests': [], 'api_statuses': [], 'errors': []}
+    def on_response(response):
+        if len(result['api_statuses']) < 40 and response.request.resource_type in ('xhr', 'fetch'):
+            result['api_statuses'].append({'host': urlsplit(response.url).hostname,
+                                           'status': response.status, 'resource_type': response.request.resource_type})
+    page.on('response', on_response)
+    try:
+        response = await page.goto(url, wait_until='domcontentloaded', timeout=30000)
+        await page.wait_for_timeout(8000)
+        result['status'] = response.status if response else None
+        result['title'] = (await page.title())[:100]
+        result['table_count'] = await page.locator('table').count()
+        result['table_row_count'] = await page.locator('table tr').count()
+        result['role_row_count'] = await page.locator('[role="row"]').count()
+        result['section_headings'] = (await page.locator('h1,h2,h3,[role="tab"]').all_inner_texts())[:30]
+        # Only column labels; never store actual player rows.
+        result['table_headers'] = await page.locator('table').evaluate_all('''tables => tables.map(t =>
+          [...t.querySelectorAll('tr')].slice(0,1).map(r =>
+            [...r.querySelectorAll('th,td')].map(c => c.innerText.trim().slice(0,50))))''')
+        result['match_links'] = await page.locator('a[href]').evaluate_all('''links => links.map(a => {
+          const u=new URL(a.href); return u.hostname==='tulospalvelu.ringette.fi' && /^\\/match\\/\\d+/.test(u.pathname) ? u.pathname : null
+        }).filter(Boolean).slice(0,30)''')
+        await page.screenshot(path=str(OUTPUT / f'{name}.png'), full_page=True, animations='disabled')
+    except Exception as exc:
+        result['errors'].append(type(exc).__name__)
+    finally:
+        page.remove_listener('response', on_response)
+    return result
 
 async def main():
-    report = {'created_utc': datetime.now(timezone.utc).isoformat(), 'pages': {}}
+    report = {'created_utc': datetime.now(timezone.utc).isoformat(), 'matches': {},
+              'note': 'Only public page structures, headers and screenshot evidence. No player records extracted.'}
     try:
-        async with async_playwright() as playwright:
-            browser = await playwright.chromium.launch(headless=True)
-            context = await browser.new_context(locale='fi-FI', viewport={'width': 1440, 'height': 900})
-            page = await context.new_page()
-            for name, url in URLS.items():
-                info = {'url_path': safe_path(url), 'requests': [], 'http_errors': [],
-                        'request_failures': [], 'console_error_count': 0, 'page_error_count': 0}
-                def on_request(request):
-                    path = safe_path(request.url)
-                    if path is not None and len(info['requests']) < 150:
-                        info['requests'].append({'method': request.method, 'path': path,
-                                                 'resource_type': request.resource_type})
-                def on_response(response):
-                    if response.status >= 400 and len(info['http_errors']) < 50:
-                        info['http_errors'].append({'status': response.status,
-                                                    'origin': urlsplit(response.url).hostname or 'unknown',
-                                                    'path': safe_path(response.url)})
-                def on_failed(request):
-                    if len(info['request_failures']) < 50:
-                        info['request_failures'].append({'origin': urlsplit(request.url).hostname or 'unknown',
-                                                         'path': safe_path(request.url),
-                                                         'type': request.resource_type})
-                def on_console(message):
-                    if message.type == 'error':
-                        info['console_error_count'] += 1
-                def on_pageerror(error):
-                    info['page_error_count'] += 1
-                handlers = [('request', on_request), ('response', on_response),
-                            ('requestfailed', on_failed), ('console', on_console), ('pageerror', on_pageerror)]
-                for event, handler in handlers:
-                    page.on(event, handler)
-                try:
-                    response = await page.goto(url, wait_until='domcontentloaded', timeout=30000)
-                    await page.wait_for_timeout(9000)
-                    info['http_status'] = response.status if response else None
-                    info['title'] = (await page.title())[:120]
-                    info['tables'] = await page.locator('table').count()
-                    info['table_rows'] = await page.locator('table tr').count()
-                    info['role_rows'] = await page.locator('[role="row"]').count()
-                    info['body_text_length'] = len(await page.locator('body').inner_text())
-                    await page.screenshot(path=str(OUT / f'{name}.png'), full_page=True, animations='disabled')
-                except Exception as exc:
-                    info['navigation_error_type'] = type(exc).__name__
-                finally:
-                    report['pages'][name] = info
-                    for event, handler in handlers:
-                        page.remove_listener(event, handler)
+        async with async_playwright() as p:
+            browser = await p.chromium.launch(headless=True)
+            page = await browser.new_page(locale='fi-FI', viewport={'width':1440,'height':900})
+            for name, match_id in MATCHES.items():
+                # Try both observed URL forms, excluding the generic /match/ landing page.
+                report['matches'][name] = []
+                for suffix in ('', '/match'):
+                    url = f'{BASE}/match/{match_id}{suffix}'
+                    report['matches'][name].append(await inspect(page, name + ('_details' if suffix else '_main'), url))
             await browser.close()
     except Exception as exc:
         report['fatal_error_type'] = type(exc).__name__
     finally:
-        (OUT / 'raportti.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-        for name, info in report['pages'].items():
-            print(name, 'HTTP', info.get('http_status'), 'tables', info.get('tables'),
-                  'rows', info.get('table_rows'), 'HTTP errors', len(info['http_errors']),
-                  'request failures', len(info['request_failures']))
-        if report.get('fatal_error_type'):
-            print('Diagnostic failed:', report['fatal_error_type'])
+        (OUTPUT / 'otteluraportti_v2.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+        for name, views in report['matches'].items():
+            print(name, [(x.get('status'), x.get('table_count'), x.get('table_row_count')) for x in views])
 
 if __name__ == '__main__':
     asyncio.run(main())

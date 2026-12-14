@@ -1,6 +1,6 @@
 {
-  "updated": null,
-  "state": "odottaa",
+  "updated": "2026-12-14T11:01:43.060845+00:00",
+  "state": "virhe",
   "regions": {
     "ES": {
       "state": "puuttuu",
@@ -21,6 +21,7 @@
   "players": [],
   "teams": [],
   "warnings": [
-    "Tietojen poimintaa ei ole vielä varmennettu."
+    "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars: taulukkorivejä ei löytynyt",
+    "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups: taulukkorivejä ei löytynyt"
   ]
 }

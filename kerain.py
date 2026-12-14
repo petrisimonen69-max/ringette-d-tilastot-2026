@@ -54,7 +54,7 @@ async def main():
        'players':[],'teams':[],'matches':[],'regions':{},'series':[], 'warnings':[]}
  report={'updated':now,'api_status':collections.Counter(),'groups':[],'errors':[],
          'checks':{'season_aggregates_are_not_autumn':True}}
- captured=[];series={'D_ES','D_LS'}
+ captured=[];pending=[];series={'D_ES','D_LS'}
  try:
   async with async_playwright() as pw:
    browser=await pw.chromium.launch(headless=True)
@@ -62,7 +62,14 @@ async def main():
    def on_response(r):
     if urlsplit(r.url).hostname==API:
      report['api_status'][str(r.status)]+=1
-     if urlsplit(r.url).path.endswith(('getGroup','getCategories')):captured.append(r)
+     if urlsplit(r.url).path.endswith(('getGroup','getCategories')):
+      async def read_now(response):
+       try:
+        payload=await response.json()
+        captured.append((urlsplit(response.url).path,payload))
+       except Exception as exc:
+        report['errors'].append('response_read:'+type(exc).__name__+':'+str(exc)[:140])
+      pending.append(asyncio.create_task(read_now(r)))
    page.on('response',on_response)
    async def visit(url):
     r=await page.goto(url,wait_until='domcontentloaded',timeout=30000)
@@ -80,13 +87,13 @@ async def main():
      await visit(f'{BASE}/category/ringette2026/{code}/groups')
      await visit(f'{BASE}/category/ringette2026/{code}/stars')
     except Exception as e:report['errors'].append(code+':'+type(e).__name__)
+   if pending:await asyncio.gather(*pending)
    # Consume all successful public group responses, dedupe by group ID.
    seen=set()
-   for response in captured:
+   for response_path,payload in captured:
     try:
-     payload=await response.json()
      if not isinstance(payload,dict):continue
-     if urlsplit(response.url).path.endswith('getCategories'):
+     if response_path.endswith('getCategories'):
       for c in payload.get('categories') or []:
        if isinstance(c,dict):
         code=str(c.get('category_abbrevation') or '')
@@ -102,7 +109,7 @@ async def main():
      pp,tt=normalize_group(g)
      data['players']+=pp;data['teams']+=tt
      report['groups'].append({'code':code,'group_id':g.get('group_id'),'players':len(pp),'teams':len(tt)})
-    except Exception as e:report['errors'].append('group_parse:'+type(e).__name__)
+    except Exception as e:report['errors'].append('group_parse:'+type(e).__name__+':'+str(e)[:140])
    await browser.close()
  except Exception as e:report['errors'].append('fatal:'+type(e).__name__)
  # Preserve previous verified team rows if the source is temporarily unavailable.

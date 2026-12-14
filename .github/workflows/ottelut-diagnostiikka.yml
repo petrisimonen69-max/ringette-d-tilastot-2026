@@ -16,13 +16,13 @@ jobs:
         run: |
           python -m pip install playwright==1.58.0
           python -m playwright install --with-deps chromium
-      - name: Tutki yksittaiset ottelut
+      - name: Tutki otteluiden valilehdet
         run: python ottelut_diagnostiikka.py
       - name: Tallenna raportti ja kuvat
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ringette-otteluraportti-v2
+          name: ringette-otteluraportti-v3
           path: ottelut_diagnostiikka_tulokset/
           retention-days: 3
           if-no-files-found: warn

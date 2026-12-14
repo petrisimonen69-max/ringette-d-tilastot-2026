@@ -1,23 +1,47 @@
 name: Ringette API-yhteystesti
+
 on:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   diagnose:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v6
+      - name: Hae tiedostot
+        uses: actions/checkout@v4
+
+      - name: Ota Python kayttoon
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Asenna selain
+
+      - name: Asenna Playwright ja Chromium
         run: |
           python -m pip install playwright==1.58.0
           python -m playwright install --with-deps chromium
+
+      - name: Tarkista TLS-varmenne
+        shell: bash
+        run: |
+          echo '=== OpenSSL-versio ==='
+          openssl version
+          echo '=== Varmenneketjun tarkistus ==='
+          set +e
+          timeout 20 openssl s_client \
+            -connect ringette.api.torneopal.com:443 \
+            -servername ringette.api.torneopal.com \
+            -verify_return_error \
+            </dev/null 2>&1 | grep -E 'verify error|Verify return code|Verification error|subject=|issuer=|CONNECTED|certificate verify failed'
+          echo '=== TLS-tarkistus suoritettu ==='
+          exit 0
+
       - name: Testaa API-yhteys
         run: python api_diagnostiikka.py
+
       - name: Tallenna raportti
         if: always()
         uses: actions/upload-artifact@v4
@@ -25,3 +49,4 @@ jobs:
           name: ringette-api-yhteystesti
           path: api_diagnostiikka_tulokset/api_raportti.json
           retention-days: 3
+          if-no-files-found: warn

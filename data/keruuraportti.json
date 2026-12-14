@@ -1,0 +1,179 @@
+{
+  "generated_utc": "2026-12-14T13:18:48.287717+00:00",
+  "series": {
+    "D_ES": {
+      "region": "ES",
+      "views": {
+        "groups": {
+          "ok": true,
+          "table_rows": 12,
+          "linked_match_count": 2
+        },
+        "stars": {
+          "ok": true,
+          "table_rows": 14,
+          "linked_match_count": 2
+        },
+        "matches": {
+          "ok": true,
+          "table_rows": 0,
+          "linked_match_count": 4
+        }
+      },
+      "match_ids": [
+        581075,
+        581078,
+        581079,
+        583005
+      ]
+    },
+    "D_LS": {
+      "region": "LS",
+      "views": {
+        "groups": {
+          "ok": true,
+          "table_rows": 12,
+          "linked_match_count": 2
+        },
+        "stars": {
+          "ok": true,
+          "table_rows": 14,
+          "linked_match_count": 2
+        },
+        "matches": {
+          "ok": true,
+          "table_rows": 0,
+          "linked_match_count": 2
+        }
+      },
+      "match_ids": [
+        581079,
+        583005
+      ]
+    }
+  },
+  "matches": {
+    "581075": {
+      "id": 581075,
+      "counted": false,
+      "reasons": [
+        "future_fixture",
+        "completion_unverified",
+        "team_attribution_unverified"
+      ],
+      "date": "2026-12-20",
+      "completion_verified": false,
+      "player_rows_detected": 33,
+      "team_attribution_verified": false
+    },
+    "581078": {
+      "id": 581078,
+      "counted": false,
+      "reasons": [
+        "future_fixture",
+        "completion_unverified",
+        "team_attribution_unverified"
+      ],
+      "date": "2026-12-19",
+      "completion_verified": false,
+      "player_rows_detected": 42,
+      "team_attribution_verified": false
+    },
+    "581079": {
+      "id": 581079,
+      "counted": false,
+      "reasons": [
+        "completion_unverified",
+        "team_attribution_unverified"
+      ],
+      "date": "2026-12-14",
+      "completion_verified": false,
+      "player_rows_detected": 25,
+      "team_attribution_verified": false
+    },
+    "583005": {
+      "id": 583005,
+      "counted": false,
+      "reasons": [
+        "not_D"
+      ]
+    }
+  },
+  "api": [
+    {
+      "path": "/taso/img/pdficon_small.png",
+      "status": 200,
+      "count": 4
+    },
+    {
+      "path": "/taso/rest/getCalendar",
+      "status": 200,
+      "count": 15
+    },
+    {
+      "path": "/taso/rest/getCategories",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getCategory",
+      "status": 200,
+      "count": 6
+    },
+    {
+      "path": "/taso/rest/getCities",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getClubs",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getGroup",
+      "status": 200,
+      "count": 3
+    },
+    {
+      "path": "/taso/rest/getMatch",
+      "status": 200,
+      "count": 15
+    },
+    {
+      "path": "/taso/rest/getMatches",
+      "status": 200,
+      "count": 17
+    },
+    {
+      "path": "/taso/rest/getNews",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getSeasons",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getSite",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "path": "/taso/rest/getVenues",
+      "status": 200,
+      "count": 11
+    }
+  ],
+  "issues": [],
+  "checks": {
+    "series_found": 2,
+    "match_links_found": 4,
+    "matches_inspected": 4,
+    "completed_verified_and_attributed": 0,
+    "player_rows_published": 0,
+    "team_rows_published": 22,
+    "full_coverage_verified": false
+  }
+}

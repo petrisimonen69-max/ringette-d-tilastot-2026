@@ -1,0 +1,27 @@
+name: Ringette ottelutietojen diagnostiikka
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Asenna Playwright
+        run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: Tutki ottelulinkit
+        run: python ottelut_diagnostiikka.py
+      - name: Tallenna raportti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ringette-otteluraportti
+          path: ottelut_diagnostiikka_tulokset/otteluraportti.json
+          retention-days: 3

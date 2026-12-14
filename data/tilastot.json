@@ -1,27 +1,854 @@
 {
-  "updated": "2026-12-14T11:01:43.060845+00:00",
-  "state": "virhe",
+  "updated": "2026-12-14T12:13:39.523817+00:00",
+  "state": "osittain",
+  "period": "2026-08-01/2026-12-31",
+  "period_verified": false,
+  "players": [
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "1",
+        "sarake_2": "Kiekko-Espoo D13 Keltaiset",
+        "O": "9",
+        "V": "9",
+        "T": "0",
+        "H": "0",
+        "MT": "156",
+        "MP": "42",
+        "ME": "114",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "2",
+        "sarake_2": "Kiekko-Espoo D13 Siniset",
+        "O": "10",
+        "V": "9",
+        "T": "0",
+        "H": "1",
+        "MT": "154",
+        "MP": "46",
+        "ME": "108",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "3",
+        "sarake_2": "Helsinki",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "77",
+        "MP": "55",
+        "ME": "22",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "4",
+        "sarake_2": "Lahti",
+        "O": "9",
+        "V": "6",
+        "T": "0",
+        "H": "3",
+        "MT": "80",
+        "MP": "44",
+        "ME": "36",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "5",
+        "sarake_2": "Blue Rings",
+        "O": "9",
+        "V": "6",
+        "T": "0",
+        "H": "3",
+        "MT": "77",
+        "MP": "70",
+        "ME": "7",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "6",
+        "sarake_2": "Tikka",
+        "O": "10",
+        "V": "5",
+        "T": "1",
+        "H": "4",
+        "MT": "78",
+        "MP": "74",
+        "ME": "4",
+        "P": "11"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "7",
+        "sarake_2": "NSR",
+        "O": "9",
+        "V": "3",
+        "T": "0",
+        "H": "6",
+        "MT": "46",
+        "MP": "54",
+        "ME": "-8",
+        "P": "6"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "8",
+        "sarake_2": "Haukat",
+        "O": "10",
+        "V": "3",
+        "T": "0",
+        "H": "7",
+        "MT": "59",
+        "MP": "102",
+        "ME": "-43",
+        "P": "6"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "9",
+        "sarake_2": "KaPa-51",
+        "O": "10",
+        "V": "2",
+        "T": "0",
+        "H": "8",
+        "MT": "57",
+        "MP": "115",
+        "ME": "-58",
+        "P": "4"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "10",
+        "sarake_2": "Hyvinkää",
+        "O": "9",
+        "V": "1",
+        "T": "0",
+        "H": "8",
+        "MT": "27",
+        "MP": "106",
+        "ME": "-79",
+        "P": "2"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "#": "11",
+        "sarake_2": "Kiekko-Espoo D14",
+        "O": "9",
+        "V": "0",
+        "T": "0",
+        "H": "9",
+        "MT": "34",
+        "MP": "137",
+        "ME": "-103",
+        "P": "0"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 1,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars",
+      "sarakkeet": {
+        "Pelaaja": "No data available",
+        "Joukkue": "",
+        "Yht": ""
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "1",
+        "sarake_2": "FoPS Vihreä",
+        "O": "10",
+        "V": "9",
+        "T": "0",
+        "H": "1",
+        "MT": "117",
+        "MP": "22",
+        "ME": "95",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "2",
+        "sarake_2": "UJK",
+        "O": "10",
+        "V": "8",
+        "T": "0",
+        "H": "2",
+        "MT": "132",
+        "MP": "54",
+        "ME": "78",
+        "P": "16"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "3",
+        "sarake_2": "VG-62",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "103",
+        "MP": "34",
+        "ME": "69",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "4",
+        "sarake_2": "Rauman Lukko",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "91",
+        "MP": "34",
+        "ME": "57",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "5",
+        "sarake_2": "BLD",
+        "O": "10",
+        "V": "6",
+        "T": "0",
+        "H": "4",
+        "MT": "72",
+        "MP": "75",
+        "ME": "-3",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "6",
+        "sarake_2": "VaPS",
+        "O": "10",
+        "V": "5",
+        "T": "0",
+        "H": "5",
+        "MT": "87",
+        "MP": "76",
+        "ME": "11",
+        "P": "10"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "7",
+        "sarake_2": "LuKi-82",
+        "O": "10",
+        "V": "5",
+        "T": "0",
+        "H": "5",
+        "MT": "73",
+        "MP": "70",
+        "ME": "3",
+        "P": "10"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "8",
+        "sarake_2": "Jyske-RNK",
+        "O": "10",
+        "V": "3",
+        "T": "2",
+        "H": "5",
+        "MT": "53",
+        "MP": "66",
+        "ME": "-13",
+        "P": "8"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "9",
+        "sarake_2": "TuTo",
+        "O": "10",
+        "V": "2",
+        "T": "0",
+        "H": "8",
+        "MT": "49",
+        "MP": "91",
+        "ME": "-42",
+        "P": "4"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "10",
+        "sarake_2": "FoPS Valkoinen",
+        "O": "10",
+        "V": "1",
+        "T": "0",
+        "H": "9",
+        "MT": "22",
+        "MP": "132",
+        "ME": "-110",
+        "P": "2"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "#": "11",
+        "sarake_2": "LäKi",
+        "O": "10",
+        "V": "0",
+        "T": "0",
+        "H": "10",
+        "MT": "21",
+        "MP": "166",
+        "ME": "-145",
+        "P": "0"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 1,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/stars",
+      "sarakkeet": {
+        "Pelaaja": "No data available",
+        "Joukkue": "",
+        "Yht": ""
+      }
+    }
+  ],
+  "teams": [
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "1",
+        "sarake_2": "Kiekko-Espoo D13 Keltaiset",
+        "O": "9",
+        "V": "9",
+        "T": "0",
+        "H": "0",
+        "MT": "156",
+        "MP": "42",
+        "ME": "114",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "2",
+        "sarake_2": "Kiekko-Espoo D13 Siniset",
+        "O": "10",
+        "V": "9",
+        "T": "0",
+        "H": "1",
+        "MT": "154",
+        "MP": "46",
+        "ME": "108",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "3",
+        "sarake_2": "Helsinki",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "77",
+        "MP": "55",
+        "ME": "22",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "4",
+        "sarake_2": "Lahti",
+        "O": "9",
+        "V": "6",
+        "T": "0",
+        "H": "3",
+        "MT": "80",
+        "MP": "44",
+        "ME": "36",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "5",
+        "sarake_2": "Blue Rings",
+        "O": "9",
+        "V": "6",
+        "T": "0",
+        "H": "3",
+        "MT": "77",
+        "MP": "70",
+        "ME": "7",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "6",
+        "sarake_2": "Tikka",
+        "O": "10",
+        "V": "5",
+        "T": "1",
+        "H": "4",
+        "MT": "78",
+        "MP": "74",
+        "ME": "4",
+        "P": "11"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "7",
+        "sarake_2": "NSR",
+        "O": "9",
+        "V": "3",
+        "T": "0",
+        "H": "6",
+        "MT": "46",
+        "MP": "54",
+        "ME": "-8",
+        "P": "6"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "8",
+        "sarake_2": "Haukat",
+        "O": "10",
+        "V": "3",
+        "T": "0",
+        "H": "7",
+        "MT": "59",
+        "MP": "102",
+        "ME": "-43",
+        "P": "6"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "9",
+        "sarake_2": "KaPa-51",
+        "O": "10",
+        "V": "2",
+        "T": "0",
+        "H": "8",
+        "MT": "57",
+        "MP": "115",
+        "ME": "-58",
+        "P": "4"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "10",
+        "sarake_2": "Hyvinkää",
+        "O": "9",
+        "V": "1",
+        "T": "0",
+        "H": "8",
+        "MT": "27",
+        "MP": "106",
+        "ME": "-79",
+        "P": "2"
+      }
+    },
+    {
+      "alue": "ES",
+      "sarja": "D_ES",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups",
+      "sarakkeet": {
+        "#": "11",
+        "sarake_2": "Kiekko-Espoo D14",
+        "O": "9",
+        "V": "0",
+        "T": "0",
+        "H": "9",
+        "MT": "34",
+        "MP": "137",
+        "ME": "-103",
+        "P": "0"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "1",
+        "sarake_2": "FoPS Vihreä",
+        "O": "10",
+        "V": "9",
+        "T": "0",
+        "H": "1",
+        "MT": "117",
+        "MP": "22",
+        "ME": "95",
+        "P": "18"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "2",
+        "sarake_2": "UJK",
+        "O": "10",
+        "V": "8",
+        "T": "0",
+        "H": "2",
+        "MT": "132",
+        "MP": "54",
+        "ME": "78",
+        "P": "16"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "3",
+        "sarake_2": "VG-62",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "103",
+        "MP": "34",
+        "ME": "69",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "4",
+        "sarake_2": "Rauman Lukko",
+        "O": "10",
+        "V": "7",
+        "T": "1",
+        "H": "2",
+        "MT": "91",
+        "MP": "34",
+        "ME": "57",
+        "P": "15"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "5",
+        "sarake_2": "BLD",
+        "O": "10",
+        "V": "6",
+        "T": "0",
+        "H": "4",
+        "MT": "72",
+        "MP": "75",
+        "ME": "-3",
+        "P": "12"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "6",
+        "sarake_2": "VaPS",
+        "O": "10",
+        "V": "5",
+        "T": "0",
+        "H": "5",
+        "MT": "87",
+        "MP": "76",
+        "ME": "11",
+        "P": "10"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "7",
+        "sarake_2": "LuKi-82",
+        "O": "10",
+        "V": "5",
+        "T": "0",
+        "H": "5",
+        "MT": "73",
+        "MP": "70",
+        "ME": "3",
+        "P": "10"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "8",
+        "sarake_2": "Jyske-RNK",
+        "O": "10",
+        "V": "3",
+        "T": "2",
+        "H": "5",
+        "MT": "53",
+        "MP": "66",
+        "ME": "-13",
+        "P": "8"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "9",
+        "sarake_2": "TuTo",
+        "O": "10",
+        "V": "2",
+        "T": "0",
+        "H": "8",
+        "MT": "49",
+        "MP": "91",
+        "ME": "-42",
+        "P": "4"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "10",
+        "sarake_2": "FoPS Valkoinen",
+        "O": "10",
+        "V": "1",
+        "T": "0",
+        "H": "9",
+        "MT": "22",
+        "MP": "132",
+        "ME": "-110",
+        "P": "2"
+      }
+    },
+    {
+      "alue": "LS",
+      "sarja": "D_LS",
+      "taulukko": 0,
+      "lahde": "https://tulospalvelu.ringette.fi/category/ringette2026/D_LS/groups",
+      "sarakkeet": {
+        "#": "11",
+        "sarake_2": "LäKi",
+        "O": "10",
+        "V": "0",
+        "T": "0",
+        "H": "10",
+        "MT": "21",
+        "MP": "166",
+        "ME": "-145",
+        "P": "0"
+      }
+    }
+  ],
   "regions": {
     "ES": {
-      "state": "puuttuu",
-      "players": 0,
-      "teams": 0
+      "players": 12,
+      "teams": 11,
+      "state": "osittain"
     },
     "LS": {
-      "state": "puuttuu",
-      "players": 0,
-      "teams": 0
+      "players": 12,
+      "teams": 11,
+      "state": "osittain"
     },
     "IS": {
-      "state": "puuttuu",
       "players": 0,
-      "teams": 0
+      "teams": 0,
+      "state": "puuttuu"
     }
   },
-  "players": [],
-  "teams": [],
+  "series": [
+    {
+      "code": "D_ES",
+      "region": "ES"
+    },
+    {
+      "code": "D_LS",
+      "region": "LS"
+    }
+  ],
   "warnings": [
-    "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/stars: taulukkorivejä ei löytynyt",
-    "https://tulospalvelu.ringette.fi/category/ringette2026/D_ES/groups: taulukkorivejä ei löytynyt"
+    "Koko Suomen kattavuutta ja syksyn 2026 aikarajausta ei ole varmennettu. Sarjasivut voivat näyttää koko kauden luvut."
   ]
 }

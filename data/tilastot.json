@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:18:48.287717+00:00",
+  "updated": "2026-12-14T13:37:15.156578+00:00",
   "state": "osittain",
   "period": "2026-08-01/2026-12-31",
   "period_verified": false,
@@ -292,37 +292,21 @@
       "P": 0
     }
   ],
-  "matches": [
-    {
-      "id": 581075,
-      "date": "2026-12-20",
-      "verified": false
-    },
-    {
-      "id": 581078,
-      "date": "2026-12-19",
-      "verified": false
-    },
-    {
-      "id": 581079,
-      "date": "2026-12-14",
-      "verified": false
-    }
-  ],
+  "matches": [],
   "regions": {
     "ES": {
-      "teams": 11,
       "players": 0,
+      "teams": 11,
       "state": "osittain"
     },
     "LS": {
-      "teams": 11,
       "players": 0,
+      "teams": 11,
       "state": "osittain"
     },
     "IS": {
-      "teams": 0,
       "players": 0,
+      "teams": 0,
       "state": "puuttuu"
     }
   },
@@ -337,7 +321,7 @@
     }
   ],
   "warnings": [
-    "Pelaajatilastojen laskenta odottaa päättyneiden otteluiden ja joukkuejaon luotettavaa vahvistusta.",
-    "Kaikkien alueiden ja syksyn 2026 otteluiden kattavuutta ei ole vielä vahvistettu."
+    "Pelaajatilastot ovat getGroup-rajapinnan koko kauden summia, eivät varmennettuja syksyn 2026 tilastoja.",
+    "Ottelukohtainen aikarajaus, otteluiden täydellisyys ja kaikkien alueiden kattavuus ovat vielä vahvistamatta."
   ]
 }

@@ -35,6 +35,23 @@ async def main():
     if m.type=='error' and len(errors)<20:errors.append('Browser console error (details withheld)')
    def on_page_error(e):
     if len(page_errors)<20:page_errors.append('JavaScript exception (details withheld)')
+   def on_response(response):
+    if response.status >= 400:
+        print(
+            "HTTP-VIRHE:",
+            response.status,
+            response.url.split("?")[0]
+        )
+
+def on_request_failed(request):
+    print(
+        "PYYNTÖ EPÄONNISTUI:",
+        request.url.split("?")[0],
+        request.failure
+    )
+
+page.on("response", on_response)
+page.on("requestfailed", on_request_failed)
    page.on('request',on_request);page.on('console',on_console);page.on('pageerror',on_page_error)
    try:
     response=await page.goto(url,wait_until='domcontentloaded',timeout=30000)
@@ -54,6 +71,8 @@ async def main():
     info['requests']=req;info['console_errors']=errors;info['page_errors']=page_errors
     report['pages'][name]=info
     page.remove_listener('request',on_request);page.remove_listener('console',on_console);page.remove_listener('pageerror',on_page_error)
+    page.remove_listener("response", on_response)
+page.remove_listener("requestfailed", on_request_failed)
   await browser.close()
   (OUT/'raportti.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
   for name,info in report['pages'].items():print(name,'HTTP',info.get('http_status'),'tables',info.get('tables'),'rows',info.get('table_rows'),'role_rows',info.get('role_rows'))

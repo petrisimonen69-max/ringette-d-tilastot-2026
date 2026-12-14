@@ -1,15 +1,10 @@
 {
-  "updated": "2026-12-14T13:37:15.156578+00:00",
+  "updated": "2026-12-14T13:43:36.770037+00:00",
   "api_status": {
     "200": 58
   },
   "groups": [],
-  "errors": [
-    "group_parse:Error",
-    "group_parse:Error",
-    "group_parse:Error",
-    "group_parse:Error"
-  ],
+  "errors": [],
   "checks": {
     "season_aggregates_are_not_autumn": true,
     "series_identified": 2,

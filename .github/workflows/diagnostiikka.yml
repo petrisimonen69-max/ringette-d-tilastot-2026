@@ -1,0 +1,28 @@
+name: Ringette HTML-diagnostiikka
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Asenna Playwright
+        run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: Tutki julkiset sarjasivut
+        run: python diagnostiikka.py
+      - name: Tallenna diagnostiikka-artifakti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ringette-diagnostiikka
+          path: diagnostiikka_tulokset/
+          retention-days: 3
+          if-no-files-found: warn

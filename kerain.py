@@ -71,7 +71,7 @@ async def main():
          'groups_received':[],'rejections':[],'errors':[],'checks':{}}
  data={'updated':now,'state':'virhe','period':'2026-08-01/2026-12-31','period_verified':False,
        'players':[],'teams':[],'matches':[],'regions':{},'series':[], 'warnings':[]}
- captured=[];pending=[];counts=collections.Counter();codes={'D_ES','D_LS'}
+ captured=[];pending=[];counts=collections.Counter();codes={'D_ES','D_LS'};navigation=[]
  try:
   async with async_playwright() as pw:
    browser=await pw.chromium.launch(headless=True)
@@ -85,7 +85,7 @@ async def main():
    def response(r):
     if urlsplit(r.url).hostname!=API:return
     endpoint=urlsplit(r.url).path.rsplit('/',1)[-1];counts[endpoint]+=1
-    if r.status==200 and endpoint in ('getCategories','getCategory','getGroup'):
+    if r.status==200 and endpoint in ('getCategories','getCategory','getGroup','getMatches','getMatch'):
      pending.append(asyncio.create_task(read_response(r)))
    page.on('response',response)
    async def visit(url):
@@ -102,6 +102,21 @@ async def main():
      await visit(f'{BASE}/category/ringette2026/{code}/groups')
      await visit(f'{BASE}/category/ringette2026/{code}/stars')
     except Exception as e:report['errors'].append(code+':'+type(e).__name__)
+   # Visit real group routes from page anchors; do not guess API hash parameters.
+   for code in sorted(codes):
+    try:
+     await visit(f'{BASE}/category/ringette2026/{code}/groups')
+     hrefs=await page.locator('a[href]').evaluate_all('(els)=>els.map(e=>e.href)')
+     candidates=[]
+     for href in hrefs:
+      parsed=urlsplit(href)
+      if parsed.hostname!='tulospalvelu.ringette.fi':continue
+      if re.search(r'/group/|/groups/\d+',parsed.path):candidates.append(href)
+     for href in list(dict.fromkeys(candidates))[:12]:
+      try:
+       await visit(href);navigation.append({'category':code,'route':urlsplit(href).path,'ok':True})
+      except Exception as exc:navigation.append({'category':code,'route':urlsplit(href).path,'error':type(exc).__name__})
+    except Exception as exc:report['errors'].append('group_navigation:'+code+':'+type(exc).__name__)
    if pending:await asyncio.gather(*pending)
    await browser.close()
  except Exception as e:report['errors'].append('browser:'+type(e).__name__+':'+str(e)[:150])
@@ -145,6 +160,8 @@ async def main():
   pc=sum(p['alue']==a for p in data['players']);tc=sum(t['alue']==a for t in data['teams'])
   data['regions'][a]={'players':pc,'teams':tc,'state':'osittain' if pc or tc else 'puuttuu'}
  report['endpoint_counts']=dict(counts)
+ report['group_navigation']=navigation
+ report['group_navigation_attempts']=len(navigation)
  report['checks']={'series_identified':len(codes),'categories_parsed':len(categories),
   'groups_expected':len(report['groups_expected']),'groups_received':len(report['groups_received']),
   'player_rows':len(data['players']),'team_rows':len(data['teams']),

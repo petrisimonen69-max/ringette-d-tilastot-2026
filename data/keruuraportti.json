@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-15T08:06:19.202754+00:00",
+  "updated": "2026-12-15T08:19:58.539700+00:00",
   "endpoint_counts": {
-    "getMatches": 9,
-    "getCalendar": 5,
-    "getSite": 5,
-    "getCities": 5,
-    "getNews": 5,
-    "getClubs": 5,
-    "getSeasons": 5,
-    "getVenues": 5,
-    "getMatch": 5,
-    "getCategories": 5,
-    "getCategory": 4
+    "getMatches": 15,
+    "getSeasons": 9,
+    "getNews": 9,
+    "getCities": 9,
+    "getClubs": 9,
+    "getCalendar": 9,
+    "getSite": 9,
+    "getMatch": 9,
+    "getVenues": 9,
+    "getCategories": 9,
+    "getCategory": 6,
+    "getGroup": 2
   },
   "categories": [
     {
@@ -45,18 +46,40 @@
       "group_name": "A"
     }
   ],
-  "groups_received": [],
+  "groups_received": [
+    {
+      "code": "D_ES",
+      "group_id": "1"
+    },
+    {
+      "code": "D_LS",
+      "group_id": "1"
+    }
+  ],
   "rejections": [],
   "errors": [],
   "checks": {
     "series_identified": 2,
     "categories_parsed": 2,
     "groups_expected": 2,
-    "groups_received": 0,
+    "groups_received": 2,
     "player_rows": 0,
     "team_rows": 22,
     "validation_issues": {},
     "autumn_verified": false,
     "all_series_verified": false
-  }
+  },
+  "group_navigation": [
+    {
+      "category": "D_ES",
+      "route": "/group/ringette2026/D_ES/1",
+      "ok": true
+    },
+    {
+      "category": "D_LS",
+      "route": "/group/ringette2026/D_LS/1",
+      "ok": true
+    }
+  ],
+  "group_navigation_attempts": 2
 }

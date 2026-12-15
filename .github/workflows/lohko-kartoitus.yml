@@ -1,0 +1,28 @@
+name: Ringette lohkojen API-kartoitus
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Asenna selain
+        run: |
+          python -m pip install playwright==1.58.0
+          python -m playwright install --with-deps chromium
+      - name: Selvitä lohkojen rakenne
+        run: python lohko_kartoitus.py
+      - name: Tallenna raportti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ringette-lohkoraportti
+          path: lohko_kartoitus_tulokset/
+          retention-days: 3
+          if-no-files-found: warn

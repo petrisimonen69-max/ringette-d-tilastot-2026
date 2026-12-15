@@ -18,11 +18,11 @@ jobs:
         run: |
           python -m pip install playwright==1.58.0
           python -m playwright install --with-deps chromium
-      - name: Testaa parseri ja laskenta
+      - name: Testaa rakenteet ja laskenta
         run: python -m unittest discover -s tests -v
-      - name: Hae ja tarkista tilastot
+      - name: Kerää kategoriat lohkot ja tilastot
         run: python kerain.py
-      - name: Tallenna virheraportti myos epaonnistuessa
+      - name: Tallenna raportti myos virheessa
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -30,11 +30,11 @@ jobs:
           path: data/keruuraportti.json
           retention-days: 7
           if-no-files-found: warn
-      - name: Julkaise vain onnistunut keruu
+      - name: Julkaise onnistuneet tiedot
         if: success()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/tilastot.json data/keruuraportti.json
-          git diff --cached --quiet || git commit -m 'Paivita Ringette D -tilastot'
+          git diff --cached --quiet || git commit -m 'Paivita Ringette D data'
           git push

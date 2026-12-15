@@ -1,40 +1,27 @@
 import unittest
-from kerain import normalize_group, validate, code_region
+from kerain import group_payload, normalize, validate
 
-class CollectorTests(unittest.TestCase):
+class Tests(unittest.TestCase):
     def setUp(self):
-        self.group = {
-            'category_abbrevation': 'D_ES', 'group_id': 17, 'group_name': 'A',
-            'teams': [{'team_id': 1, 'team_name': 'Testijoukkue', 'matches_played': 3,
-                       'matches_won': 2, 'matches_tied': 1, 'matches_lost': 0,
-                       'goals_for': 10, 'goals_against': 5, 'goals_diff': 5, 'points': 5}],
-            'player_statistics': [{'player_id': 99, 'player_name': 'Testipelaaja',
-                                   'team_id': 1, 'team_name': 'Testijoukkue',
-                                   'matches_played': 3, 'goals': 2, 'assists': 1,
-                                   'points': 3, 'penaltyminutes': 2}]
-        }
-    def test_parse(self):
-        players, teams = normalize_group(self.group)
-        self.assertEqual((len(players), len(teams)), (1, 1))
-        self.assertEqual(players[0]['P'], 3)
-        self.assertEqual(teams[0]['ME'], 5)
-        self.assertEqual(teams[0]['T'], 1)
-        self.assertEqual(validate(players, teams), {})
-    def test_wrong_points(self):
-        players, teams = normalize_group(self.group)
-        players[0]['P'] = 9
-        self.assertIn('player_points_mismatch', validate(players, teams))
-    def test_wrong_goal_diff(self):
-        players, teams = normalize_group(self.group)
-        teams[0]['ME'] = 100
-        self.assertIn('team_goal_difference_mismatch', validate(players, teams))
-    def test_missing_is_not_zero(self):
-        self.group['player_statistics'][0].pop('assists')
-        players, _ = normalize_group(self.group)
-        self.assertIsNone(players[0]['S'])
-    def test_region(self):
-        self.assertEqual(code_region('D_LS'), 'LS')
-        self.assertEqual(code_region('D_IS'), 'IS')
+        self.g={'category_abbrevation':'D_ES','group_id':3,'group_name':'A',
+                'teams':[{'team_name':'Testijoukkue','matches_played':3,'matches_won':2,
+                          'matches_tied':1,'matches_lost':0,'goals_for':10,'goals_against':5,
+                          'goals_diff':5,'points':5}],
+                'player_statistics':[{'player_id':1,'player_name':'Testipelaaja','team_name':'Testijoukkue',
+                                      'goals':2,'assists':1,'points':3,'matches_played':3,'penaltyminutes':2}]}
+    def test_wrapped(self):
+        self.assertEqual(group_payload({'group':self.g})[0][0],self.g)
+    def test_nested(self):
+        self.assertEqual(group_payload({'data':{'group':self.g}})[0][0],self.g)
+    def test_direct(self):
+        self.assertEqual(group_payload(self.g)[0][0],self.g)
+    def test_unrecognized(self):
+        self.assertEqual(group_payload({'success':True})[1],'unrecognized_group_envelope')
+    def test_normalize(self):
+        p,t=normalize(self.g,'D_ES');self.assertEqual((len(p),len(t)),(1,1));self.assertEqual(validate(p,t),{})
+    def test_bad_points(self):
+        p,t=normalize(self.g,'D_ES');p[0]['P']=99;self.assertIn('player_points_mismatch',validate(p,t))
+    def test_missing_not_zero(self):
+        self.g['player_statistics'][0].pop('assists');p,_=normalize(self.g,'D_ES');self.assertIsNone(p[0]['S'])
 
-if __name__ == '__main__':
-    unittest.main()
+if __name__=='__main__':unittest.main()

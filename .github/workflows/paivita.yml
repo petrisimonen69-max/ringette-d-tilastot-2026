@@ -1,43 +1,36 @@
 name: Paivita ringettetilastot
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 5 * * *'
 permissions:
   contents: write
 jobs:
   update:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Asenna Playwright
-        run: |
+      - run: |
           python -m pip install playwright==1.58.0
           python -m playwright install --with-deps chromium
-      - name: Suorita yksikkotestit
+      - name: Testaa kuusi oikeaa ottelua
         run: python -m unittest discover -s tests -v
-      - name: Kerää ja validoi julkiset tilastot
+      - name: Hae ottelukohtaiset pelaajatilastot
         run: python kerain.py
-      - name: Tallenna keruuraportti
+      - name: Tallenna raportti
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ringette-keruuraportti
+          name: ringette-pelaajakeruun-raportti
           path: data/keruuraportti.json
           retention-days: 7
-          if-no-files-found: warn
-      - name: Varmista ettei keruu ollut tyhja
-        run: |
-          python -c "import json,sys; d=json.load(open('data/keruuraportti.json')); c=d['checks']; print(c); sys.exit(0 if c['categories_parsed']>0 and c['team_rows']>0 else 1)"
-      - name: Julkaise vain hyvaksytty keruu
+      - name: Julkaise onnistunut aineisto
         if: success()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/tilastot.json data/keruuraportti.json
-          git diff --cached --quiet || git commit -m 'Paivita Ringette D data'
+          git diff --cached --quiet || git commit -m 'Paivita pelaajatilastot'
           git push

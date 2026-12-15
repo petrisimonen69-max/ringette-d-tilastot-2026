@@ -28,7 +28,8 @@ def parse_match(payload):
  lineups=m.get('lineups') or []
  if not isinstance(lineups,list) or not lineups:return None,'no_lineups'
  goals=m.get('goals') or []
- if sum(integer(x.get('goals')) or 0 for x in lineups)!=len(goals):return None,'goal_reconciliation_failed'
+ attributed=[x for x in goals if x.get('player_id')]
+ if sum(integer(x.get('goals')) or 0 for x in lineups)!=len(attributed):return None,'goal_reconciliation_failed'
  result=[]
  penalties=collections.Counter()
  for e in m.get('events') or []:
@@ -92,13 +93,12 @@ async def main():
  AUDIT.parent.mkdir(parents=True,exist_ok=True)
  AUDIT.write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
  # Never publish incomplete season totals as a complete player leaderboard.
- if not ids or len(accepted)!=len(ids):
-  print('Incomplete:',audit['accepted_count'],'/',len(ids),'preserving old data')
-  raise SystemExit('Ottelukohtainen pelaajakeruu jäi vajaaksi; tilastot.json säilytettiin.')
- old['players']=aggregate(accepted.values());old['updated']=audit['updated']
- old['period_verified']=True # For the enumerated, accepted matches only; national coverage remains unverified.
+ if not ids or not accepted:
+  raise SystemExit('Yhtään hyväksyttyä ottelua ei saatu; vanha tilastot.json säilytettiin.')
+ old['players']=aggregate(accepted.values());old['updated']=audit['updated'];old['coverage']={'accepted':len(accepted),'expected':len(ids),'missing_ids':sorted(audit['rejected'])}
+ old['period_verified']=len(accepted)==len(ids) # Only enumerated matches; nationwide coverage unverified.
  old['state']='osittain' # Nationwide series coverage is still unverified.
- old['warnings']=['Syksyn 2026 pelaajatiedot kerätty kaikista tiedostossa luetelluista päättyneistä otteluista. Koko Suomen sarjakattavuus ei ole varmennettu.']
+ old['warnings']=[f'Pelaajatilastot kattavat {len(accepted)}/{len(ids)} tiedostossa lueteltua ottelua. Puuttuvat ottelut: '+', '.join(sorted(audit['rejected'])), 'Koko Suomen sarjakattavuus ei ole varmennettu. Osittaisia tilastoja ei saa tulkita täydelliseksi pistepörssiksi.']
  for region in old.get('regions',{}):
   old['regions'][region]['players']=sum(x['alue']==region for x in old['players'])
  DATA.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding='utf-8')

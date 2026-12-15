@@ -3,6 +3,7 @@
 Season statistics are never labelled verified autumn statistics.
 """
 import asyncio, collections, json, re
+from datetime import date
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -65,13 +66,37 @@ def validate(players,teams):
   if None not in (t['MT'],t['MP'],t['ME']) and t['MT']-t['MP']!=t['ME']:problems['team_goal_difference_mismatch']+=1
  return dict(problems)
 
+def normalize_match(match):
+    """Extract only explicit D-series, ISO-dated fixtures; never infer final status."""
+    if not isinstance(match, dict):
+        return None
+    code = str(match.get('category_abbrevation') or match.get('category_id') or '')
+    if not re.match(r'^D(?:[_-]|$)', code, re.I):
+        return None
+    raw = str(match.get('match_date') or match.get('date') or match.get('match_start') or '')
+    iso = raw[:10]
+    try:
+        parsed = date.fromisoformat(iso)
+    except ValueError:
+        return None
+    if not date(2026, 8, 1) <= parsed <= date(2026, 12, 31):
+        return None
+    mid = match.get('match_id')
+    if mid is None:
+        return None
+    status = str(match.get('match_status') or match.get('status') or '').lower()
+    finished = status in ('finished', 'final', 'played', 'completed', 'päättynyt')
+    return {'id': mid, 'date': iso, 'sarja': code, 'alue': area(code),
+            'status': status or 'tuntematon', 'verified': finished}
+
+
 async def main():
  now=datetime.now(timezone.utc).isoformat()
  report={'updated':now,'endpoint_counts':{},'categories':[],'groups_expected':[],
-         'groups_received':[],'rejections':[],'errors':[],'checks':{}}
+         'groups_received':[],'rejections':[],'errors':[],'checks':{},'match_audit':{'candidate_count':0,'autumn_count':0,'completed_verified':0,'unresolved_status':0}}
  data={'updated':now,'state':'virhe','period':'2026-08-01/2026-12-31','period_verified':False,
        'players':[],'teams':[],'matches':[],'regions':{},'series':[], 'warnings':[]}
- captured=[];pending=[];counts=collections.Counter();codes={'D_ES','D_LS'};navigation=[]
+ captured=[];pending=[];counts=collections.Counter();codes={'D_ES','D_LS'}
  try:
   async with async_playwright() as pw:
    browser=await pw.chromium.launch(headless=True)
@@ -102,26 +127,25 @@ async def main():
      await visit(f'{BASE}/category/ringette2026/{code}/groups')
      await visit(f'{BASE}/category/ringette2026/{code}/stars')
     except Exception as e:report['errors'].append(code+':'+type(e).__name__)
-   # Visit real group routes from page anchors; do not guess API hash parameters.
    for code in sorted(codes):
     try:
      await visit(f'{BASE}/category/ringette2026/{code}/groups')
      hrefs=await page.locator('a[href]').evaluate_all('(els)=>els.map(e=>e.href)')
-     candidates=[]
-     for href in hrefs:
+     for href in list(dict.fromkeys(hrefs)):
       parsed=urlsplit(href)
-      if parsed.hostname!='tulospalvelu.ringette.fi':continue
-      if re.search(r'/group/|/groups/\d+',parsed.path):candidates.append(href)
-     for href in list(dict.fromkeys(candidates))[:12]:
-      try:
-       await visit(href);navigation.append({'category':code,'route':urlsplit(href).path,'ok':True})
-      except Exception as exc:navigation.append({'category':code,'route':urlsplit(href).path,'error':type(exc).__name__})
-    except Exception as exc:report['errors'].append('group_navigation:'+code+':'+type(exc).__name__)
+      if parsed.hostname=='tulospalvelu.ringette.fi' and re.search(r'/group/ringette2026/[^/]+/\d+',parsed.path):
+       try:await visit(href)
+       except Exception as exc:report['errors'].append('group_link:'+type(exc).__name__)
+    except Exception as exc:report['errors'].append('group_list:'+type(exc).__name__)
    if pending:await asyncio.gather(*pending)
    await browser.close()
  except Exception as e:report['errors'].append('browser:'+type(e).__name__+':'+str(e)[:150])
- categories={};groups={}
+ categories={};groups={};raw_matches={}
  for endpoint,payload in captured:
+  if endpoint=='getMatches':
+   for match in payload.get('matches') or []:
+    if isinstance(match,dict) and match.get('match_id') is not None:
+     raw_matches[str(match['match_id'])]=match
   if endpoint=='getCategories':
    for c in payload.get('categories') or []:
     if isinstance(c,dict) and re.match(r'^D(?:[_-]|$)',str(c.get('category_abbrevation') or ''),re.I):
@@ -155,21 +179,26 @@ async def main():
     data['teams']=[x for x in data['teams'] if not (x.get('team_id')==t.get('team_id') and x.get('sarja')==t.get('sarja'))]
    data['teams'].append(t)
  if not categories:report['rejections'].append({'endpoint':'getCategory','reason':'no_D_category_payloads'})
+ # getMatches returns candidate fixtures, but an explicit completion flag is required.
+ for match in raw_matches.values():
+  record=normalize_match(match)
+  if record:data['matches'].append(record)
+ report['match_audit']={'candidate_count':len(raw_matches),'autumn_count':len(data['matches']),
+                        'completed_verified':sum(bool(m['verified']) for m in data['matches']),
+                        'unresolved_status':sum(not m['verified'] for m in data['matches'])}
  data['series']=[{'code':c,'region':area(c)} for c in sorted(codes)]
  for a in AREAS:
   pc=sum(p['alue']==a for p in data['players']);tc=sum(t['alue']==a for t in data['teams'])
   data['regions'][a]={'players':pc,'teams':tc,'state':'osittain' if pc or tc else 'puuttuu'}
  report['endpoint_counts']=dict(counts)
- report['group_navigation']=navigation
- report['group_navigation_attempts']=len(navigation)
  report['checks']={'series_identified':len(codes),'categories_parsed':len(categories),
   'groups_expected':len(report['groups_expected']),'groups_received':len(report['groups_received']),
   'player_rows':len(data['players']),'team_rows':len(data['teams']),
   'validation_issues':validate(data['players'],data['teams']),
-  'autumn_verified':False,'all_series_verified':False}
+  'autumn_verified':False,'all_series_verified':False,'match_candidates':len(raw_matches),'autumn_match_rows':len(data['matches'])}
  data['state']='osittain' if data['players'] or data['teams'] else 'virhe'
  data['warnings']=['Tilastot ovat getCategory/getGroup-rajapintojen kausitietoja, eivät varmennettuja syksyn 2026 tilastoja.',
-  'Ottelukohtainen rajaus ja kaikkien D-sarjojen kattavuus ovat keskeneräisiä.']
+  'Ottelukohtainen pelaajatilastojen laskenta ja kaikkien D-sarjojen kattavuus ovat keskeneräisiä.']
  OUT.parent.mkdir(parents=True,exist_ok=True)
  AUDIT.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
  if categories and (data['players'] or data['teams']):

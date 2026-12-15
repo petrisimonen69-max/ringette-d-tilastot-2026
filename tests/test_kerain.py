@@ -16,3 +16,18 @@ class Tests(unittest.TestCase):
  def test_regions(self):
   self.assertEqual(area('D_IS'),'IS')
 if __name__=='__main__':unittest.main()
+
+from kerain import normalize_match
+
+class MatchTests(unittest.TestCase):
+    def test_autumn_completed(self):
+        x=normalize_match({'match_id':123,'category_abbrevation':'D_ES','match_date':'2026-10-03','match_status':'finished'})
+        self.assertTrue(x['verified']);self.assertEqual(x['date'],'2026-10-03')
+    def test_future_period_excluded(self):
+        self.assertIsNone(normalize_match({'match_id':1,'category_abbrevation':'D_ES','match_date':'2027-01-01'}))
+    def test_other_series_excluded(self):
+        self.assertIsNone(normalize_match({'match_id':1,'category_abbrevation':'C_ES','match_date':'2026-10-01'}))
+    def test_unknown_status_not_verified(self):
+        self.assertFalse(normalize_match({'match_id':1,'category_abbrevation':'D_LS','match_date':'2026-11-01'})['verified'])
+    def test_missing_date_excluded(self):
+        self.assertIsNone(normalize_match({'match_id':1,'category_abbrevation':'D_LS'}))

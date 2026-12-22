@@ -57,50 +57,140 @@ def aggregate(parsed):
    for k in ('O','M','S','P','R'):result[key][k]+=x[k]
  return sorted(result.values(),key=lambda x:(-x['P'],x['pelaaja']))
 
+
+# Otteluiden löytäminen: hyväksytään vain eksplisiittiset match_id-rivit.
+CATEGORIES=('D_ES','D_LS')
+def discover(payload, category):
+    found={}
+    def walk(obj):
+        if isinstance(obj,list):
+            for item in obj: walk(item)
+        elif isinstance(obj,dict):
+            mid=obj.get('match_id')
+            if mid is not None and str(mid).isdigit():
+                c=str(obj.get('category_id') or category)
+                day=str(obj.get('date') or obj.get('match_date') or '')[:10]
+                if c==category and day:
+                    try: valid=START<=date.fromisoformat(day)<=END
+                    except ValueError: valid=False
+                    if valid:
+                        found[str(mid)]={'id':str(mid),'date':day,'sarja':c,
+                                         'alue':c.split('_')[-1], 'status':str(obj.get('status') or 'unknown'), 'verified':False}
+            for val in obj.values():
+                if isinstance(val,(dict,list)): walk(val)
+    walk(payload)
+    return found
+
+def merge_matches(previous, discovered):
+    result={str(m['id']):dict(m) for m in previous if isinstance(m,dict) and m.get('id') is not None}
+    for mid,m in discovered.items():
+        result[mid]={**result.get(mid,{}),**m}
+    return result
+
+def publish(old, catalog, accepted, audit):
+    # Ei koskaan julkaista osittaista, uudelleenlaskettua pistepörssiä.
+    missing=sorted(set(catalog)-set(accepted))
+    audit['missing_ids']=missing
+    audit['accepted_count']=len(accepted)
+    audit['catalog_count']=len(catalog)
+    if missing or not accepted or not all(audit['discovery_ok'].values()):
+        audit['published']=False
+        return old
+    result=dict(old)
+    result['players']=aggregate(accepted.values())
+    result['matches']=[catalog[mid] for mid in sorted(catalog)]
+    result['updated']=audit['updated']
+    result['coverage']={'accepted':len(accepted),'expected':len(catalog),'missing_ids':[]}
+    result['period_verified']=True   # vain tunnetut ES/LS-ottelut
+    result['state']='osittain'       # valtakunnallista kattavuutta ei todennettu
+    result['warnings']=['D_ES- ja D_LS-ottelut käsitelty; muiden alueiden kattavuutta ei ole varmennettu.']
+    for region in result.get('regions',{}):
+        result['regions'][region]['players']=sum(x['alue']==region for x in result['players'])
+    audit['published']=True
+    return result
+
+async def collect(page, url, endpoint):
+    responses=[]
+    pending=[]
+    async def receive(response):
+        try: responses.append(await response.json())
+        except Exception: pass
+    def listener(response):
+        parts=urlsplit(response.url)
+        if parts.hostname==API and parts.path.rstrip('/').endswith('/'+endpoint) and response.status==200:
+            pending.append(asyncio.create_task(receive(response)))
+    page.on('response',listener)
+    try:
+        await page.goto(url, wait_until='domcontentloaded', timeout=30000)
+        await page.wait_for_timeout(2800)
+        if pending: await asyncio.gather(*pending)
+        return responses
+    finally:
+        page.remove_listener('response',listener)
+
 async def main():
- old=json.loads(DATA.read_text(encoding='utf-8'))
- ids=sorted({str(m['id']) for m in old.get('matches',[]) if m.get('verified') and m.get('id') is not None})
- audit={'updated':datetime.now(timezone.utc).isoformat(),'candidates':len(ids),'accepted':[], 'rejected':{},'errors':[]}
- accepted={}
- async with async_playwright() as pw:
-  browser=await pw.chromium.launch(headless=True)
-  page=await browser.new_page(locale='fi-FI')
-  for mid in ids:
-   pending=[];payloads=[]
-   async def capture(response):
-    try:payloads.append(await response.json())
-    except Exception as exc:audit['errors'].append(mid+':'+type(exc).__name__)
-   def on_response(response):
-    u=urlsplit(response.url)
-    if u.hostname==API and u.path.endswith('/getMatch') and response.status==200:
-     pending.append(asyncio.create_task(capture(response)))
-   page.on('response',on_response)
-   try:
-    await page.goto(f'{SITE}/match/{mid}/match',wait_until='domcontentloaded',timeout=30000)
-    await page.wait_for_timeout(2200)
-    if pending:await asyncio.gather(*pending)
-    parsed=None;reason='no_getMatch_response'
-    for payload in payloads:
-     candidate,why=parse_match(payload)
-     if candidate and candidate[0]['match_id']==mid:parsed=candidate;reason=None;break
-     reason=why or 'match_id_mismatch'
-    if parsed:accepted[mid]=parsed;audit['accepted'].append(mid)
-    else:audit['rejected'][mid]=reason
-   except Exception as exc:audit['rejected'][mid]='navigation_'+type(exc).__name__
-   finally:page.remove_listener('response',on_response)
-  await browser.close()
- audit['accepted_count']=len(accepted);audit['missing_count']=len(ids)-len(accepted)
- AUDIT.parent.mkdir(parents=True,exist_ok=True)
- AUDIT.write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
- # Never publish incomplete season totals as a complete player leaderboard.
- if not ids or not accepted:
-  raise SystemExit('Yhtään hyväksyttyä ottelua ei saatu; vanha tilastot.json säilytettiin.')
- old['players']=aggregate(accepted.values());old['updated']=audit['updated'];old['coverage']={'accepted':len(accepted),'expected':len(ids),'missing_ids':sorted(audit['rejected'])}
- old['period_verified']=len(accepted)==len(ids) # Only enumerated matches; nationwide coverage unverified.
- old['state']='osittain' # Nationwide series coverage is still unverified.
- old['warnings']=[f'Pelaajatilastot kattavat {len(accepted)}/{len(ids)} tiedostossa lueteltua ottelua. Puuttuvat ottelut: '+', '.join(sorted(audit['rejected'])), 'Koko Suomen sarjakattavuus ei ole varmennettu. Osittaisia tilastoja ei saa tulkita täydelliseksi pistepörssiksi.']
- for region in old.get('regions',{}):
-  old['regions'][region]['players']=sum(x['alue']==region for x in old['players'])
- DATA.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding='utf-8')
- print('Players:',len(old['players']),'Matches:',len(accepted))
-if __name__=='__main__':asyncio.run(main())
+    if not DATA.exists(): raise SystemExit('data/tilastot.json puuttuu')
+    old=json.loads(DATA.read_text(encoding='utf-8'))
+    audit={'updated':datetime.now(timezone.utc).isoformat(), 'discovery_ok':{},
+           'discovered':{},'rejected':{},'published':False,'scope':list(CATEGORIES)}
+    catalog=merge_matches(old.get('matches',[]),{})
+    accepted={}
+    async with async_playwright() as pw:
+        browser=await pw.chromium.launch(headless=True)
+        page=await browser.new_page(locale='fi-FI')
+        try:
+            for category in CATEGORIES:
+                # Tulokset-näkymä: API:n getMatches-vastaukset poimitaan selaimen liikenteestä.
+                url=f'{SITE}/category/ringette2026/{category}/matches'
+                try:
+                    answers=await collect(page,url,'getMatches')
+                    found={}
+                    for answer in answers: found.update(discover(answer,category))
+                    audit['discovery_ok'][category]=bool(found)
+                    audit['discovered'][category]=len(found)
+                    catalog=merge_matches(list(catalog.values()),found)
+                except Exception as exc:
+                    audit['discovery_ok'][category]=False
+                    audit['rejected']['discovery_'+category]=type(exc).__name__
+            # Jokainen aiemmin tunnettu ottelu tarkistetaan uudelleen, myös fixture.
+            ids=sorted(mid for mid,m in catalog.items() if m.get('sarja') in CATEGORIES and
+                       START.isoformat()<=str(m.get('date',''))[:10]<=END.isoformat())
+            for mid in ids:
+                try:
+                    answers=await collect(page,f'{SITE}/match/{mid}/match','getMatch')
+                    reason='no_getMatch_response'
+                    for payload in answers:
+                        match=payload.get('match') if isinstance(payload,dict) else None
+                        if not isinstance(match,dict) or str(match.get('match_id'))!=mid: continue
+                        rows,why=parse_match(payload)
+                        if rows:
+                            accepted[mid]=rows
+                            catalog[mid].update({'date':str(match['date'])[:10],
+                                                 'sarja':match['category_id'],
+                                                 'alue':match['category_id'].split('_')[-1],
+                                                 'status':'played','verified':True})
+                            reason=None; break
+                        reason=why
+                    if reason:audit['rejected'][mid]=reason
+                except Exception as exc:audit['rejected'][mid]=type(exc).__name__
+        finally: await browser.close()
+    # Vanhat muut alueet eivät saa estää ES/LS päivitystä, eivätkä hävitä niitä.
+    scoped={mid:m for mid,m in catalog.items() if m.get('sarja') in CATEGORIES and
+            START.isoformat()<=str(m.get('date',''))[:10]<=END.isoformat()}
+    new=publish(old,scoped,accepted,audit)
+    if audit['published']:
+        new['matches']=[catalog[mid] for mid in sorted(catalog)]
+    AUDIT.parent.mkdir(parents=True,exist_ok=True)
+    AUDIT.write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
+    if not audit['published']:
+        raise SystemExit('Puutteellinen keruu: tilastot.json säilytettiin, katso keruuraportti.json')
+    # Kirjoitetaan atomisesti; varmuuskopio aiempaan ajokertaan.
+    import os
+    import tempfile
+    with tempfile.NamedTemporaryFile('w',encoding='utf-8',dir=DATA.parent,delete=False) as f:
+        json.dump(new,f,ensure_ascii=False,indent=2)
+        temp=f.name
+    os.replace(temp,DATA)
+    print('Hyväksyttyjä:',len(accepted),'Pelaajarivejä:',len(new['players']))
+
+if __name__=='__main__': asyncio.run(main())

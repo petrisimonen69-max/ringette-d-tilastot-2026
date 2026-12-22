@@ -1,0 +1,28 @@
+name: SV-kentan diagnostiikka
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sv-diagnostiikka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Asenna Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Suorita SV-diagnostiikka
+        run: python sv_diagnostiikka.py
+      - name: Tallenna vain anonymisoitu raportti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sv-diagnostiikka-raportti
+          path: sv_diagnostiikka_raportti.json
+          if-no-files-found: warn
+          retention-days: 7

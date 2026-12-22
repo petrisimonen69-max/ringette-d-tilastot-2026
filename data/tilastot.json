@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-15T11:20:07.293809+00:00",
+  "updated": "2026-12-22T08:34:04.875330+00:00",
   "state": "osittain",
   "period": "2026-08-01/2026-12-31",
-  "period_verified": false,
+  "period_verified": true,
   "players": [
+    {
+      "player_id": "59335",
+      "team_id": "105174",
+      "pelaaja": "Kotaviita Emilia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 31,
+      "S": 21,
+      "P": 52,
+      "R": 12
+    },
     {
       "player_id": "61063",
       "team_id": "105270",
@@ -15,18 +27,6 @@
       "S": 12,
       "P": 49,
       "R": 14
-    },
-    {
-      "player_id": "59335",
-      "team_id": "105174",
-      "pelaaja": "Kotaviita Emilia",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 27,
-      "S": 20,
-      "P": 47,
-      "R": 10
     },
     {
       "player_id": "59378",
@@ -130,11 +130,11 @@
       "pelaaja": "Mäkinen Mea",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
-      "M": 27,
+      "O": 10,
+      "M": 28,
       "S": 7,
-      "P": 34,
-      "R": 14
+      "P": 35,
+      "R": 18
     },
     {
       "player_id": "59566",
@@ -159,6 +159,18 @@
       "S": 20,
       "P": 32,
       "R": 20
+    },
+    {
+      "player_id": "61112",
+      "team_id": "105174",
+      "pelaaja": "Huhanantti Pihla",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 5,
+      "M": 25,
+      "S": 7,
+      "P": 32,
+      "R": 8
     },
     {
       "player_id": "58982",
@@ -269,6 +281,18 @@
       "R": 12
     },
     {
+      "player_id": "60606",
+      "team_id": "105231",
+      "pelaaja": "Louhelainen Aino",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 14,
+      "S": 14,
+      "P": 28,
+      "R": 12
+    },
+    {
       "player_id": "60827",
       "team_id": "105224",
       "pelaaja": "Mäkilä Mi",
@@ -281,28 +305,28 @@
       "R": 18
     },
     {
-      "player_id": "61112",
+      "player_id": "60043",
       "team_id": "105174",
-      "pelaaja": "Huhanantti Pihla",
+      "pelaaja": "Luomala Isabell",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 4,
-      "M": 22,
-      "S": 5,
+      "O": 8,
+      "M": 11,
+      "S": 16,
       "P": 27,
       "R": 4
     },
     {
-      "player_id": "60606",
-      "team_id": "105231",
-      "pelaaja": "Louhelainen Aino",
+      "player_id": "58546",
+      "team_id": "105174",
+      "pelaaja": "Aaltonen Meea",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
-      "M": 13,
-      "S": 14,
-      "P": 27,
-      "R": 12
+      "O": 6,
+      "M": 14,
+      "S": 12,
+      "P": 26,
+      "R": 8
     },
     {
       "player_id": "58546",
@@ -362,18 +386,6 @@
       "M": 10,
       "S": 15,
       "P": 25,
-      "R": 4
-    },
-    {
-      "player_id": "60043",
-      "team_id": "105174",
-      "pelaaja": "Luomala Isabell",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 10,
-      "S": 14,
-      "P": 24,
       "R": 4
     },
     {
@@ -485,6 +497,30 @@
       "R": 20
     },
     {
+      "player_id": "59776",
+      "team_id": "105231",
+      "pelaaja": "Valkeinen Venla",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 11,
+      "S": 10,
+      "P": 21,
+      "R": 0
+    },
+    {
+      "player_id": "62100",
+      "team_id": "105180",
+      "pelaaja": "Vuoristo Anni",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 14,
+      "S": 7,
+      "P": 21,
+      "R": 16
+    },
+    {
       "player_id": "59613",
       "team_id": "105173",
       "pelaaja": "Zhao Yudi",
@@ -509,16 +545,28 @@
       "R": 20
     },
     {
-      "player_id": "62100",
-      "team_id": "105180",
-      "pelaaja": "Vuoristo Anni",
+      "player_id": "58937",
+      "team_id": "105174",
+      "pelaaja": "Seppänen Pihla",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
-      "M": 13,
-      "S": 7,
+      "O": 5,
+      "M": 9,
+      "S": 11,
       "P": 20,
-      "R": 12
+      "R": 6
+    },
+    {
+      "player_id": "58836",
+      "team_id": "105231",
+      "pelaaja": "Tenhunen Aino",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 11,
+      "S": 9,
+      "P": 20,
+      "R": 4
     },
     {
       "player_id": "60309",
@@ -557,18 +605,6 @@
       "R": 16
     },
     {
-      "player_id": "58836",
-      "team_id": "105231",
-      "pelaaja": "Tenhunen Aino",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 10,
-      "S": 9,
-      "P": 19,
-      "R": 4
-    },
-    {
       "player_id": "59127",
       "team_id": "105205",
       "pelaaja": "Tiainen Jade",
@@ -581,12 +617,24 @@
       "R": 0
     },
     {
+      "player_id": "61348",
+      "team_id": "105180",
+      "pelaaja": "Aaltonen Nelli",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 11,
+      "S": 7,
+      "P": 18,
+      "R": 14
+    },
+    {
       "player_id": "61864",
       "team_id": "105180",
       "pelaaja": "Fager Mandi",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 15,
       "S": 3,
       "P": 18,
@@ -615,30 +663,6 @@
       "S": 3,
       "P": 18,
       "R": 8
-    },
-    {
-      "player_id": "59776",
-      "team_id": "105231",
-      "pelaaja": "Valkeinen Venla",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 9,
-      "S": 9,
-      "P": 18,
-      "R": 0
-    },
-    {
-      "player_id": "58546",
-      "team_id": "105174",
-      "pelaaja": "Aaltonen Meea",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 5,
-      "M": 9,
-      "S": 8,
-      "P": 17,
-      "R": 6
     },
     {
       "player_id": "60310",
@@ -689,16 +713,16 @@
       "R": 8
     },
     {
-      "player_id": "58937",
-      "team_id": "105174",
-      "pelaaja": "Seppänen Pihla",
+      "player_id": "58216",
+      "team_id": "105180",
+      "pelaaja": "Petrell Sara",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 4,
-      "M": 8,
-      "S": 9,
+      "O": 6,
+      "M": 11,
+      "S": 6,
       "P": 17,
-      "R": 6
+      "R": 4
     },
     {
       "player_id": "60887",
@@ -725,18 +749,6 @@
       "R": 0
     },
     {
-      "player_id": "61348",
-      "team_id": "105180",
-      "pelaaja": "Aaltonen Nelli",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 10,
-      "S": 6,
-      "P": 16,
-      "R": 12
-    },
-    {
       "player_id": "59788",
       "team_id": "105252",
       "pelaaja": "Hänninen Ronja",
@@ -749,6 +761,18 @@
       "R": 6
     },
     {
+      "player_id": "62700",
+      "team_id": "105180",
+      "pelaaja": "Kovanen Vilhelmiina",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 6,
+      "S": 10,
+      "P": 16,
+      "R": 2
+    },
+    {
       "player_id": "59303",
       "team_id": "105173",
       "pelaaja": "Olenius Ella",
@@ -759,18 +783,6 @@
       "S": 10,
       "P": 16,
       "R": 2
-    },
-    {
-      "player_id": "58216",
-      "team_id": "105180",
-      "pelaaja": "Petrell Sara",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 5,
-      "M": 11,
-      "S": 5,
-      "P": 16,
-      "R": 4
     },
     {
       "player_id": "59041",
@@ -831,18 +843,6 @@
       "S": 9,
       "P": 15,
       "R": 10
-    },
-    {
-      "player_id": "62700",
-      "team_id": "105180",
-      "pelaaja": "Kovanen Vilhelmiina",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 6,
-      "S": 9,
-      "P": 15,
-      "R": 2
     },
     {
       "player_id": "62545",
@@ -915,6 +915,18 @@
       "S": 9,
       "P": 13,
       "R": 8
+    },
+    {
+      "player_id": "59622",
+      "team_id": "105231",
+      "pelaaja": "Koivula Neela",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 5,
+      "M": 9,
+      "S": 4,
+      "P": 13,
+      "R": 4
     },
     {
       "player_id": "61270",
@@ -1121,6 +1133,18 @@
       "R": 2
     },
     {
+      "player_id": "62286",
+      "team_id": "105174",
+      "pelaaja": "Myrsky Isla",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 6,
+      "M": 3,
+      "S": 9,
+      "P": 12,
+      "R": 4
+    },
+    {
       "player_id": "60620",
       "team_id": "105205",
       "pelaaja": "Niskanen Owami",
@@ -1203,18 +1227,6 @@
       "S": 6,
       "P": 11,
       "R": 6
-    },
-    {
-      "player_id": "62286",
-      "team_id": "105174",
-      "pelaaja": "Myrsky Isla",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 5,
-      "M": 3,
-      "S": 8,
-      "P": 11,
-      "R": 2
     },
     {
       "player_id": "59882",
@@ -1313,6 +1325,18 @@
       "R": 0
     },
     {
+      "player_id": "63950",
+      "team_id": "105231",
+      "pelaaja": "Hiekkavirta Niia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 4,
+      "S": 6,
+      "P": 10,
+      "R": 4
+    },
+    {
       "player_id": "60479",
       "team_id": "105237",
       "pelaaja": "Kallio Sinna",
@@ -1383,6 +1407,18 @@
       "S": 6,
       "P": 10,
       "R": 2
+    },
+    {
+      "player_id": "59399",
+      "team_id": "105180",
+      "pelaaja": "Mäenanttila Ellen",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 2,
+      "S": 8,
+      "P": 10,
+      "R": 10
     },
     {
       "player_id": "62539",
@@ -1474,11 +1510,11 @@
       "pelaaja": "Wikstedt Nelli",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 5,
       "S": 5,
       "P": 10,
-      "R": 8
+      "R": 10
     },
     {
       "player_id": "59613",
@@ -1515,6 +1551,18 @@
       "S": 3,
       "P": 9,
       "R": 0
+    },
+    {
+      "player_id": "59289",
+      "team_id": "105174",
+      "pelaaja": "Huhtala Senja",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 7,
+      "M": 5,
+      "S": 4,
+      "P": 9,
+      "R": 4
     },
     {
       "player_id": "61040",
@@ -1558,7 +1606,7 @@
       "pelaaja": "Niemitalo Hilma",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 1,
       "S": 8,
       "P": 9,
@@ -1570,11 +1618,11 @@
       "pelaaja": "Ranta Cecilia",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 8,
       "S": 1,
       "P": 9,
-      "R": 6
+      "R": 10
     },
     {
       "player_id": "58290",
@@ -1661,18 +1709,6 @@
       "R": 2
     },
     {
-      "player_id": "63950",
-      "team_id": "105231",
-      "pelaaja": "Hiekkavirta Niia",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 4,
-      "S": 4,
-      "P": 8,
-      "R": 4
-    },
-    {
       "player_id": "58625",
       "team_id": "105237",
       "pelaaja": "Korhonen Lina",
@@ -1707,6 +1743,18 @@
       "S": 3,
       "P": 8,
       "R": 2
+    },
+    {
+      "player_id": "60123",
+      "team_id": "105153",
+      "pelaaja": "Laakso Klaudia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 5,
+      "S": 3,
+      "P": 8,
+      "R": 16
     },
     {
       "player_id": "62969",
@@ -1805,18 +1853,6 @@
       "R": 2
     },
     {
-      "player_id": "59289",
-      "team_id": "105174",
-      "pelaaja": "Huhtala Senja",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 6,
-      "M": 5,
-      "S": 2,
-      "P": 7,
-      "R": 4
-    },
-    {
       "player_id": "61345",
       "team_id": "105180",
       "pelaaja": "Kaarnapuu Sanne",
@@ -1827,30 +1863,6 @@
       "S": 1,
       "P": 7,
       "R": 2
-    },
-    {
-      "player_id": "59622",
-      "team_id": "105231",
-      "pelaaja": "Koivula Neela",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 4,
-      "M": 5,
-      "S": 2,
-      "P": 7,
-      "R": 4
-    },
-    {
-      "player_id": "60123",
-      "team_id": "105153",
-      "pelaaja": "Laakso Klaudia",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 4,
-      "S": 3,
-      "P": 7,
-      "R": 12
     },
     {
       "player_id": "61807",
@@ -1887,18 +1899,6 @@
       "S": 6,
       "P": 7,
       "R": 0
-    },
-    {
-      "player_id": "59399",
-      "team_id": "105180",
-      "pelaaja": "Mäenanttila Ellen",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 0,
-      "S": 7,
-      "P": 7,
-      "R": 8
     },
     {
       "player_id": "61809",
@@ -1983,6 +1983,18 @@
       "S": 6,
       "P": 7,
       "R": 0
+    },
+    {
+      "player_id": "64022",
+      "team_id": "105153",
+      "pelaaja": "Sokura Mila",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 6,
+      "S": 1,
+      "P": 7,
+      "R": 8
     },
     {
       "player_id": "60157",
@@ -2213,6 +2225,18 @@
       "R": 0
     },
     {
+      "player_id": "107480",
+      "team_id": "105231",
+      "pelaaja": "Tommola Enna",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 3,
+      "S": 3,
+      "P": 6,
+      "R": 0
+    },
+    {
       "player_id": "61107",
       "team_id": "105248",
       "pelaaja": "Aoki Lumi",
@@ -2230,7 +2254,7 @@
       "pelaaja": "Hallikainen Eerika",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 1,
       "S": 4,
       "P": 5,
@@ -2293,6 +2317,18 @@
       "O": 10,
       "M": 2,
       "S": 3,
+      "P": 5,
+      "R": 4
+    },
+    {
+      "player_id": "63528",
+      "team_id": "105153",
+      "pelaaja": "Laurén Heidi",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 1,
+      "S": 4,
       "P": 5,
       "R": 4
     },
@@ -2381,16 +2417,16 @@
       "R": 18
     },
     {
-      "player_id": "64022",
-      "team_id": "105153",
-      "pelaaja": "Sokura Mila",
+      "player_id": "61150",
+      "team_id": "105174",
+      "pelaaja": "Salonen Silja",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
-      "M": 4,
-      "S": 1,
+      "O": 5,
+      "M": 1,
+      "S": 4,
       "P": 5,
-      "R": 6
+      "R": 14
     },
     {
       "player_id": "58762",
@@ -2403,18 +2439,6 @@
       "S": 3,
       "P": 5,
       "R": 2
-    },
-    {
-      "player_id": "107480",
-      "team_id": "105231",
-      "pelaaja": "Tommola Enna",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 2,
-      "S": 3,
-      "P": 5,
-      "R": 0
     },
     {
       "player_id": "58608",
@@ -2441,12 +2465,24 @@
       "R": 0
     },
     {
+      "player_id": "62839",
+      "team_id": "105153",
+      "pelaaja": "Verta Viivi",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 1,
+      "S": 4,
+      "P": 5,
+      "R": 2
+    },
+    {
       "player_id": "61387",
       "team_id": "105174",
       "pelaaja": "Virtanen Méa",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 3,
+      "O": 4,
       "M": 0,
       "S": 5,
       "P": 5,
@@ -2499,6 +2535,18 @@
       "S": 4,
       "P": 4,
       "R": 2
+    },
+    {
+      "player_id": "63347",
+      "team_id": "105153",
+      "pelaaja": "Granlund Vilma",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 4,
+      "S": 0,
+      "P": 4,
+      "R": 16
     },
     {
       "player_id": "61877",
@@ -2585,16 +2633,16 @@
       "R": 4
     },
     {
-      "player_id": "63528",
+      "player_id": "59117",
       "team_id": "105153",
-      "pelaaja": "Laurén Heidi",
+      "pelaaja": "Koskinen Aada",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
-      "M": 0,
-      "S": 4,
+      "O": 10,
+      "M": 1,
+      "S": 3,
       "P": 4,
-      "R": 4
+      "R": 0
     },
     {
       "player_id": "64592",
@@ -2626,7 +2674,7 @@
       "pelaaja": "Mäkelä Jenny",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 3,
       "S": 1,
       "P": 4,
@@ -2662,7 +2710,7 @@
       "pelaaja": "Romppanen Janika",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 3,
+      "O": 4,
       "M": 0,
       "S": 4,
       "P": 4,
@@ -2693,28 +2741,16 @@
       "R": 4
     },
     {
-      "player_id": "61150",
-      "team_id": "105174",
-      "pelaaja": "Salonen Silja",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 4,
-      "M": 1,
-      "S": 3,
-      "P": 4,
-      "R": 12
-    },
-    {
       "player_id": "60842",
       "team_id": "105231",
       "pelaaja": "Seppänen Mali",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 1,
       "S": 3,
       "P": 4,
-      "R": 2
+      "R": 4
     },
     {
       "player_id": "64454",
@@ -2753,18 +2789,6 @@
       "R": 0
     },
     {
-      "player_id": "62839",
-      "team_id": "105153",
-      "pelaaja": "Verta Viivi",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 1,
-      "S": 3,
-      "P": 4,
-      "R": 2
-    },
-    {
       "player_id": "62003",
       "team_id": "105151",
       "pelaaja": "Aaltonen Hilda",
@@ -2801,18 +2825,6 @@
       "R": 0
     },
     {
-      "player_id": "63347",
-      "team_id": "105153",
-      "pelaaja": "Granlund Vilma",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 3,
-      "S": 0,
-      "P": 3,
-      "R": 12
-    },
-    {
       "player_id": "63350",
       "team_id": "105237",
       "pelaaja": "Hurtig Aino",
@@ -2830,7 +2842,7 @@
       "pelaaja": "Hymylä Aava",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 1,
       "S": 2,
       "P": 3,
@@ -2871,18 +2883,6 @@
       "S": 1,
       "P": 3,
       "R": 8
-    },
-    {
-      "player_id": "59117",
-      "team_id": "105153",
-      "pelaaja": "Koskinen Aada",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 1,
-      "S": 2,
-      "P": 3,
-      "R": 0
     },
     {
       "player_id": "60851",
@@ -3041,6 +3041,18 @@
       "R": 0
     },
     {
+      "player_id": "62065",
+      "team_id": "105231",
+      "pelaaja": "Virtanen Ilona",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 0,
+      "S": 3,
+      "P": 3,
+      "R": 2
+    },
+    {
       "player_id": "64489",
       "team_id": "105151",
       "pelaaja": "Ahola Emma",
@@ -3178,7 +3190,7 @@
       "pelaaja": "Hyvärinen Sofia",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 0,
       "S": 2,
       "P": 2,
@@ -3226,7 +3238,7 @@
       "pelaaja": "Kiviniemi Viktoria",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 3,
+      "O": 4,
       "M": 1,
       "S": 1,
       "P": 2,
@@ -3334,11 +3346,11 @@
       "pelaaja": "Petrell Lily",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 1,
       "S": 1,
       "P": 2,
-      "R": 12
+      "R": 14
     },
     {
       "player_id": "59106",
@@ -3461,18 +3473,6 @@
       "R": 6
     },
     {
-      "player_id": "62065",
-      "team_id": "105231",
-      "pelaaja": "Virtanen Ilona",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 0,
-      "S": 2,
-      "P": 2,
-      "R": 2
-    },
-    {
       "player_id": "60579",
       "team_id": "105202",
       "pelaaja": "Voutilainen Elsa",
@@ -3519,6 +3519,18 @@
       "S": 0,
       "P": 1,
       "R": 0
+    },
+    {
+      "player_id": "62752",
+      "team_id": "105231",
+      "pelaaja": "Fågel Iisa",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 0,
+      "S": 1,
+      "P": 1,
+      "R": 2
     },
     {
       "player_id": "61429",
@@ -3718,7 +3730,7 @@
       "pelaaja": "Ropponen Pihla",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 0,
       "S": 1,
       "P": 1,
@@ -3862,7 +3874,7 @@
       "pelaaja": "Ukkonen Elsa",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 0,
       "S": 1,
       "P": 1,
@@ -4013,18 +4025,6 @@
       "R": 0
     },
     {
-      "player_id": "62752",
-      "team_id": "105231",
-      "pelaaja": "Fågel Iisa",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 0,
-      "S": 0,
-      "P": 0,
-      "R": 0
-    },
-    {
       "player_id": "59643",
       "team_id": "105266",
       "pelaaja": "Glade Emilia",
@@ -4090,7 +4090,7 @@
       "pelaaja": "Holmberg Emma",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4283,6 +4283,18 @@
       "sarja": "D_ES",
       "alue": "ES",
       "O": 3,
+      "M": 0,
+      "S": 0,
+      "P": 0,
+      "R": 0
+    },
+    {
+      "player_id": "60906",
+      "team_id": "105231",
+      "pelaaja": "Kirjokivi Iina",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 1,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4558,7 +4570,7 @@
       "pelaaja": "Parviainen Jutta",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 7,
+      "O": 8,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4618,7 +4630,7 @@
       "pelaaja": "Pihlajaniemi Saaga",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 5,
+      "O": 6,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4707,6 +4719,18 @@
       "S": 0,
       "P": 0,
       "R": 2
+    },
+    {
+      "player_id": "62830",
+      "team_id": "105231",
+      "pelaaja": "Salminen Iina",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 1,
+      "M": 0,
+      "S": 0,
+      "P": 0,
+      "R": 0
     },
     {
       "player_id": "65615",
@@ -6009,7 +6033,7 @@
   ],
   "regions": {
     "ES": {
-      "players": 205,
+      "players": 207,
       "teams": 11,
       "state": "osittain"
     },
@@ -6035,15 +6059,12 @@
     }
   ],
   "warnings": [
-    "Pelaajatilastot kattavat 106/108 tiedostossa lueteltua ottelua. Puuttuvat ottelut: 581038, 581079",
+    "Pelaajatilastot kattavat 108/108 tiedostossa lueteltua ottelua. Puuttuvat ottelut: ",
     "Koko Suomen sarjakattavuus ei ole varmennettu. Osittaisia tilastoja ei saa tulkita täydelliseksi pistepörssiksi."
   ],
   "coverage": {
-    "accepted": 106,
+    "accepted": 108,
     "expected": 108,
-    "missing_ids": [
-      "581038",
-      "581079"
-    ]
+    "missing_ids": []
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:34:04.875330+00:00",
+  "updated": "2026-12-22T10:26:53.791369+00:00",
   "state": "osittain",
   "period": "2026-08-01/2026-12-31",
   "period_verified": true,
@@ -77,6 +77,18 @@
       "R": 24
     },
     {
+      "player_id": "58937",
+      "team_id": "105173",
+      "pelaaja": "Seppänen Pihla",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 6,
+      "M": 24,
+      "S": 13,
+      "P": 37,
+      "R": 4
+    },
+    {
       "player_id": "59158",
       "team_id": "105234",
       "pelaaja": "Ylitalo Karla",
@@ -87,6 +99,18 @@
       "S": 12,
       "P": 37,
       "R": 12
+    },
+    {
+      "player_id": "58982",
+      "team_id": "105173",
+      "pelaaja": "Koski Olivia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 23,
+      "S": 13,
+      "P": 36,
+      "R": 10
     },
     {
       "player_id": "59714",
@@ -173,16 +197,16 @@
       "R": 8
     },
     {
-      "player_id": "58982",
+      "player_id": "58546",
       "team_id": "105173",
-      "pelaaja": "Koski Olivia",
+      "pelaaja": "Aaltonen Meea",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 7,
-      "M": 20,
-      "S": 11,
-      "P": 31,
-      "R": 10
+      "O": 6,
+      "M": 15,
+      "S": 15,
+      "P": 30,
+      "R": 6
     },
     {
       "player_id": "60280",
@@ -205,18 +229,6 @@
       "O": 10,
       "M": 13,
       "S": 17,
-      "P": 30,
-      "R": 4
-    },
-    {
-      "player_id": "58937",
-      "team_id": "105173",
-      "pelaaja": "Seppänen Pihla",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 5,
-      "M": 20,
-      "S": 10,
       "P": 30,
       "R": 4
     },
@@ -245,6 +257,18 @@
       "R": 4
     },
     {
+      "player_id": "59810",
+      "team_id": "105205",
+      "pelaaja": "Jelonen Hertta",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 19,
+      "S": 10,
+      "P": 29,
+      "R": 12
+    },
+    {
       "player_id": "58962",
       "team_id": "105243",
       "pelaaja": "Rantanen Sara",
@@ -267,18 +291,6 @@
       "S": 16,
       "P": 29,
       "R": 2
-    },
-    {
-      "player_id": "59810",
-      "team_id": "105205",
-      "pelaaja": "Jelonen Hertta",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 18,
-      "S": 10,
-      "P": 28,
-      "R": 12
     },
     {
       "player_id": "60606",
@@ -329,16 +341,16 @@
       "R": 8
     },
     {
-      "player_id": "58546",
+      "player_id": "59613",
       "team_id": "105173",
-      "pelaaja": "Aaltonen Meea",
+      "pelaaja": "Zhao Yudi",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 5,
-      "M": 12,
-      "S": 14,
+      "O": 8,
+      "M": 14,
+      "S": 12,
       "P": 26,
-      "R": 6
+      "R": 10
     },
     {
       "player_id": "58305",
@@ -387,6 +399,18 @@
       "S": 15,
       "P": 25,
       "R": 4
+    },
+    {
+      "player_id": "59983",
+      "team_id": "105173",
+      "pelaaja": "Kiviniemi Linnea",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 15,
+      "S": 9,
+      "P": 24,
+      "R": 12
     },
     {
       "player_id": "59735",
@@ -473,18 +497,6 @@
       "R": 2
     },
     {
-      "player_id": "59983",
-      "team_id": "105173",
-      "pelaaja": "Kiviniemi Linnea",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 13,
-      "S": 8,
-      "P": 21,
-      "R": 10
-    },
-    {
       "player_id": "59817",
       "team_id": "105248",
       "pelaaja": "Oksanen Olga",
@@ -495,6 +507,18 @@
       "S": 8,
       "P": 21,
       "R": 20
+    },
+    {
+      "player_id": "59127",
+      "team_id": "105205",
+      "pelaaja": "Tiainen Jade",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 13,
+      "S": 8,
+      "P": 21,
+      "R": 2
     },
     {
       "player_id": "59776",
@@ -521,18 +545,6 @@
       "R": 16
     },
     {
-      "player_id": "59613",
-      "team_id": "105173",
-      "pelaaja": "Zhao Yudi",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 11,
-      "S": 10,
-      "P": 21,
-      "R": 8
-    },
-    {
       "player_id": "58352",
       "team_id": "105234",
       "pelaaja": "Huunonen Ada-Lina",
@@ -543,6 +555,30 @@
       "S": 12,
       "P": 20,
       "R": 20
+    },
+    {
+      "player_id": "59335",
+      "team_id": "105173",
+      "pelaaja": "Kotaviita Emilia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 2,
+      "M": 12,
+      "S": 8,
+      "P": 20,
+      "R": 2
+    },
+    {
+      "player_id": "59303",
+      "team_id": "105173",
+      "pelaaja": "Olenius Ella",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 6,
+      "S": 14,
+      "P": 20,
+      "R": 2
     },
     {
       "player_id": "58937",
@@ -603,18 +639,6 @@
       "S": 6,
       "P": 19,
       "R": 16
-    },
-    {
-      "player_id": "59127",
-      "team_id": "105205",
-      "pelaaja": "Tiainen Jade",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 12,
-      "S": 7,
-      "P": 19,
-      "R": 0
     },
     {
       "player_id": "61348",
@@ -749,6 +773,18 @@
       "R": 0
     },
     {
+      "player_id": "60672",
+      "team_id": "105205",
+      "pelaaja": "Hakulinen Eeva",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 9,
+      "S": 7,
+      "P": 16,
+      "R": 2
+    },
+    {
       "player_id": "59788",
       "team_id": "105252",
       "pelaaja": "Hänninen Ronja",
@@ -767,18 +803,6 @@
       "sarja": "D_ES",
       "alue": "ES",
       "O": 9,
-      "M": 6,
-      "S": 10,
-      "P": 16,
-      "R": 2
-    },
-    {
-      "player_id": "59303",
-      "team_id": "105173",
-      "pelaaja": "Olenius Ella",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
       "M": 6,
       "S": 10,
       "P": 16,
@@ -809,18 +833,6 @@
       "R": 2
     },
     {
-      "player_id": "60672",
-      "team_id": "105205",
-      "pelaaja": "Hakulinen Eeva",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 9,
-      "S": 6,
-      "P": 15,
-      "R": 2
-    },
-    {
       "player_id": "61228",
       "team_id": "105234",
       "pelaaja": "Hinnerichsen Ottilia",
@@ -831,6 +843,18 @@
       "S": 8,
       "P": 15,
       "R": 0
+    },
+    {
+      "player_id": "60479",
+      "team_id": "105237",
+      "pelaaja": "Kallio Sinna",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 11,
+      "S": 4,
+      "P": 15,
+      "R": 10
     },
     {
       "player_id": "58982",
@@ -891,6 +915,30 @@
       "S": 8,
       "P": 14,
       "R": 0
+    },
+    {
+      "player_id": "60620",
+      "team_id": "105205",
+      "pelaaja": "Niskanen Owami",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 7,
+      "M": 5,
+      "S": 9,
+      "P": 14,
+      "R": 10
+    },
+    {
+      "player_id": "58974",
+      "team_id": "105205",
+      "pelaaja": "Aikio Enna",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 5,
+      "S": 8,
+      "P": 13,
+      "R": 2
     },
     {
       "player_id": "63774",
@@ -989,28 +1037,16 @@
       "R": 0
     },
     {
-      "player_id": "58974",
-      "team_id": "105205",
-      "pelaaja": "Aikio Enna",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 5,
-      "S": 7,
-      "P": 12,
-      "R": 2
-    },
-    {
       "player_id": "60673",
       "team_id": "105205",
       "pelaaja": "Hakulinen Aino",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 8,
       "S": 4,
       "P": 12,
-      "R": 6
+      "R": 8
     },
     {
       "player_id": "59796",
@@ -1023,6 +1059,18 @@
       "S": 6,
       "P": 12,
       "R": 24
+    },
+    {
+      "player_id": "60411",
+      "team_id": "105172",
+      "pelaaja": "Karacali Betül",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 7,
+      "S": 5,
+      "P": 12,
+      "R": 18
     },
     {
       "player_id": "59186",
@@ -1114,7 +1162,7 @@
       "pelaaja": "Malinen Aada",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 5,
       "S": 7,
       "P": 12,
@@ -1143,18 +1191,6 @@
       "S": 9,
       "P": 12,
       "R": 4
-    },
-    {
-      "player_id": "60620",
-      "team_id": "105205",
-      "pelaaja": "Niskanen Owami",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 6,
-      "M": 3,
-      "S": 9,
-      "P": 12,
-      "R": 10
     },
     {
       "player_id": "60378",
@@ -1193,6 +1229,18 @@
       "R": 4
     },
     {
+      "player_id": "60601",
+      "team_id": "105237",
+      "pelaaja": "Yu Cindy",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 5,
+      "S": 7,
+      "P": 12,
+      "R": 2
+    },
+    {
       "player_id": "59983",
       "team_id": "105174",
       "pelaaja": "Kiviniemi Linnea",
@@ -1201,18 +1249,6 @@
       "O": 3,
       "M": 6,
       "S": 5,
-      "P": 11,
-      "R": 0
-    },
-    {
-      "player_id": "59335",
-      "team_id": "105173",
-      "pelaaja": "Kotaviita Emilia",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 1,
-      "M": 7,
-      "S": 4,
       "P": 11,
       "R": 0
     },
@@ -1239,6 +1275,18 @@
       "S": 8,
       "P": 11,
       "R": 8
+    },
+    {
+      "player_id": "59577",
+      "team_id": "105172",
+      "pelaaja": "Saleem Noor",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 7,
+      "S": 4,
+      "P": 11,
+      "R": 12
     },
     {
       "player_id": "59281",
@@ -1337,18 +1385,6 @@
       "R": 4
     },
     {
-      "player_id": "60479",
-      "team_id": "105237",
-      "pelaaja": "Kallio Sinna",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 8,
-      "S": 2,
-      "P": 10,
-      "R": 6
-    },
-    {
       "player_id": "60909",
       "team_id": "105219",
       "pelaaja": "Kanerva Kerttu",
@@ -1359,18 +1395,6 @@
       "S": 8,
       "P": 10,
       "R": 8
-    },
-    {
-      "player_id": "60411",
-      "team_id": "105172",
-      "pelaaja": "Karacali Betül",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 6,
-      "S": 4,
-      "P": 10,
-      "R": 16
     },
     {
       "player_id": "89415",
@@ -1457,18 +1481,6 @@
       "R": 4
     },
     {
-      "player_id": "59577",
-      "team_id": "105172",
-      "pelaaja": "Saleem Noor",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 6,
-      "S": 4,
-      "P": 10,
-      "R": 10
-    },
-    {
       "player_id": "64634",
       "team_id": "105224",
       "pelaaja": "Suomi Loviisa",
@@ -1505,6 +1517,18 @@
       "R": 8
     },
     {
+      "player_id": "60157",
+      "team_id": "105237",
+      "pelaaja": "Tuovinen Eevi",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 6,
+      "S": 4,
+      "P": 10,
+      "R": 6
+    },
+    {
       "player_id": "60788",
       "team_id": "105180",
       "pelaaja": "Wikstedt Nelli",
@@ -1534,7 +1558,7 @@
       "pelaaja": "Elg Vilma",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 3,
       "S": 6,
       "P": 9,
@@ -1563,6 +1587,18 @@
       "S": 4,
       "P": 9,
       "R": 4
+    },
+    {
+      "player_id": "58625",
+      "team_id": "105237",
+      "pelaaja": "Korhonen Lina",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 6,
+      "S": 3,
+      "P": 9,
+      "R": 2
     },
     {
       "player_id": "61040",
@@ -1685,18 +1721,6 @@
       "R": 2
     },
     {
-      "player_id": "60601",
-      "team_id": "105237",
-      "pelaaja": "Yu Cindy",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 5,
-      "S": 4,
-      "P": 9,
-      "R": 2
-    },
-    {
       "player_id": "62728",
       "team_id": "105257",
       "pelaaja": "Aarnio Maisa",
@@ -1709,24 +1733,12 @@
       "R": 2
     },
     {
-      "player_id": "58625",
-      "team_id": "105237",
-      "pelaaja": "Korhonen Lina",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 5,
-      "S": 3,
-      "P": 8,
-      "R": 2
-    },
-    {
       "player_id": "64527",
       "team_id": "105172",
       "pelaaja": "Kunnas Alissa",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 4,
       "S": 4,
       "P": 8,
@@ -1786,7 +1798,7 @@
       "pelaaja": "Lampinen Oona",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 3,
       "S": 5,
       "P": 8,
@@ -1853,6 +1865,18 @@
       "R": 2
     },
     {
+      "player_id": "59289",
+      "team_id": "105173",
+      "pelaaja": "Huhtala Senja",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 4,
+      "M": 3,
+      "S": 4,
+      "P": 7,
+      "R": 0
+    },
+    {
       "player_id": "61345",
       "team_id": "105180",
       "pelaaja": "Kaarnapuu Sanne",
@@ -1870,7 +1894,7 @@
       "pelaaja": "Lopperi Edith",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 4,
       "S": 3,
       "P": 7,
@@ -1897,6 +1921,18 @@
       "O": 3,
       "M": 1,
       "S": 6,
+      "P": 7,
+      "R": 0
+    },
+    {
+      "player_id": "61062",
+      "team_id": "105237",
+      "pelaaja": "Nieminen Siiri",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 5,
+      "S": 2,
       "P": 7,
       "R": 0
     },
@@ -1997,18 +2033,6 @@
       "R": 8
     },
     {
-      "player_id": "60157",
-      "team_id": "105237",
-      "pelaaja": "Tuovinen Eevi",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 4,
-      "S": 3,
-      "P": 7,
-      "R": 6
-    },
-    {
       "player_id": "60967",
       "team_id": "105262",
       "pelaaja": "Aulin Emilia",
@@ -2033,6 +2057,18 @@
       "R": 24
     },
     {
+      "player_id": "60156",
+      "team_id": "105237",
+      "pelaaja": "Halenius Neela",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 5,
+      "M": 2,
+      "S": 4,
+      "P": 6,
+      "R": 0
+    },
+    {
       "player_id": "60290",
       "team_id": "105151",
       "pelaaja": "Hulmi Erin",
@@ -2050,11 +2086,11 @@
       "pelaaja": "Kastepohja Saana",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 5,
       "S": 1,
       "P": 6,
-      "R": 4
+      "R": 6
     },
     {
       "player_id": "59901",
@@ -2074,7 +2110,7 @@
       "pelaaja": "Korpinen Pihla",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 4,
       "S": 2,
       "P": 6,
@@ -2115,18 +2151,6 @@
       "S": 4,
       "P": 6,
       "R": 2
-    },
-    {
-      "player_id": "61062",
-      "team_id": "105237",
-      "pelaaja": "Nieminen Siiri",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 5,
-      "S": 1,
-      "P": 6,
-      "R": 0
     },
     {
       "player_id": "59768",
@@ -2170,7 +2194,7 @@
       "pelaaja": "Pehkonen Sofia",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 3,
       "S": 3,
       "P": 6,
@@ -2194,11 +2218,23 @@
       "pelaaja": "Salo Sara",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 1,
       "S": 5,
       "P": 6,
       "R": 0
+    },
+    {
+      "player_id": "61150",
+      "team_id": "105173",
+      "pelaaja": "Salonen Silja",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 3,
+      "M": 0,
+      "S": 6,
+      "P": 6,
+      "R": 4
     },
     {
       "player_id": "61579",
@@ -2237,6 +2273,42 @@
       "R": 0
     },
     {
+      "player_id": "59756",
+      "team_id": "105173",
+      "pelaaja": "Turppo Eevi",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 6,
+      "M": 0,
+      "S": 6,
+      "P": 6,
+      "R": 0
+    },
+    {
+      "player_id": "60604",
+      "team_id": "105237",
+      "pelaaja": "Yu Jade",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 3,
+      "S": 3,
+      "P": 6,
+      "R": 0
+    },
+    {
+      "player_id": "60416",
+      "team_id": "105237",
+      "pelaaja": "Alenius Neve",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 10,
+      "M": 5,
+      "S": 0,
+      "P": 5,
+      "R": 14
+    },
+    {
       "player_id": "61107",
       "team_id": "105248",
       "pelaaja": "Aoki Lumi",
@@ -2261,18 +2333,6 @@
       "R": 0
     },
     {
-      "player_id": "59289",
-      "team_id": "105173",
-      "pelaaja": "Huhtala Senja",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 3,
-      "M": 3,
-      "S": 2,
-      "P": 5,
-      "R": 0
-    },
-    {
       "player_id": "60959",
       "team_id": "105202",
       "pelaaja": "Koski Liine",
@@ -2290,11 +2350,11 @@
       "pelaaja": "Koso Maisa",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 1,
       "S": 4,
       "P": 5,
-      "R": 0
+      "R": 2
     },
     {
       "player_id": "61895",
@@ -2398,7 +2458,7 @@
       "pelaaja": "Rüütli Helen",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 2,
       "S": 3,
       "P": 5,
@@ -2513,16 +2573,16 @@
       "R": 0
     },
     {
-      "player_id": "60416",
-      "team_id": "105237",
-      "pelaaja": "Alenius Neve",
+      "player_id": "59334",
+      "team_id": "105172",
+      "pelaaja": "Asikainen Muñoz Mikaela",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
-      "M": 4,
-      "S": 0,
+      "O": 10,
+      "M": 3,
+      "S": 1,
       "P": 4,
-      "R": 14
+      "R": 8
     },
     {
       "player_id": "62124",
@@ -2650,7 +2710,7 @@
       "pelaaja": "Mattila Aino",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 1,
       "S": 3,
       "P": 4,
@@ -2686,7 +2746,7 @@
       "pelaaja": "Nyholm Amanda",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 4,
       "S": 0,
       "P": 4,
@@ -2777,18 +2837,6 @@
       "R": 2
     },
     {
-      "player_id": "59756",
-      "team_id": "105173",
-      "pelaaja": "Turppo Eevi",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 5,
-      "M": 0,
-      "S": 4,
-      "P": 4,
-      "R": 0
-    },
-    {
       "player_id": "62003",
       "team_id": "105151",
       "pelaaja": "Aaltonen Hilda",
@@ -2830,7 +2878,7 @@
       "pelaaja": "Hurtig Aino",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 1,
       "S": 2,
       "P": 3,
@@ -2849,6 +2897,18 @@
       "R": 4
     },
     {
+      "player_id": "62867",
+      "team_id": "105237",
+      "pelaaja": "Jokisalo Lydia",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 1,
+      "S": 2,
+      "P": 3,
+      "R": 6
+    },
+    {
       "player_id": "60830",
       "team_id": "105224",
       "pelaaja": "Karakas Mimoza",
@@ -2861,12 +2921,24 @@
       "R": 16
     },
     {
+      "player_id": "60199",
+      "team_id": "105172",
+      "pelaaja": "Katona Farnas Lilla",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 9,
+      "M": 0,
+      "S": 3,
+      "P": 3,
+      "R": 2
+    },
+    {
       "player_id": "60158",
       "team_id": "105237",
       "pelaaja": "Kiilo Katariina",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 0,
       "S": 3,
       "P": 3,
@@ -2890,7 +2962,7 @@
       "pelaaja": "Lehto Noora",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 6,
+      "O": 7,
       "M": 2,
       "S": 1,
       "P": 3,
@@ -2902,7 +2974,7 @@
       "pelaaja": "Levo Enni",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 9,
+      "O": 10,
       "M": 0,
       "S": 3,
       "P": 3,
@@ -2967,18 +3039,6 @@
       "S": 2,
       "P": 3,
       "R": 0
-    },
-    {
-      "player_id": "61150",
-      "team_id": "105173",
-      "pelaaja": "Salonen Silja",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 2,
-      "M": 0,
-      "S": 3,
-      "P": 3,
-      "R": 4
     },
     {
       "player_id": "60447",
@@ -3077,18 +3137,6 @@
       "R": 2
     },
     {
-      "player_id": "59334",
-      "team_id": "105172",
-      "pelaaja": "Asikainen Muñoz Mikaela",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 9,
-      "M": 2,
-      "S": 0,
-      "P": 2,
-      "R": 6
-    },
-    {
       "player_id": "57877",
       "team_id": "105237",
       "pelaaja": "Berggrén Mette",
@@ -3133,18 +3181,6 @@
       "O": 1,
       "M": 1,
       "S": 1,
-      "P": 2,
-      "R": 0
-    },
-    {
-      "player_id": "60156",
-      "team_id": "105237",
-      "pelaaja": "Halenius Neela",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 4,
-      "M": 0,
-      "S": 2,
       "P": 2,
       "R": 0
     },
@@ -3217,18 +3253,6 @@
       "O": 8,
       "M": 1,
       "S": 1,
-      "P": 2,
-      "R": 2
-    },
-    {
-      "player_id": "60199",
-      "team_id": "105172",
-      "pelaaja": "Katona Farnas Lilla",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 0,
-      "S": 2,
       "P": 2,
       "R": 2
     },
@@ -3322,11 +3346,23 @@
       "pelaaja": "Nikunen Vieno",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 1,
       "S": 1,
       "P": 2,
       "R": 4
+    },
+    {
+      "player_id": "59759",
+      "team_id": "105172",
+      "pelaaja": "Orre Iisa",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "O": 8,
+      "M": 0,
+      "S": 2,
+      "P": 2,
+      "R": 0
     },
     {
       "player_id": "61022",
@@ -3334,7 +3370,7 @@
       "pelaaja": "Pekkala Isla",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 0,
       "S": 2,
       "P": 2,
@@ -3497,18 +3533,6 @@
       "R": 0
     },
     {
-      "player_id": "60604",
-      "team_id": "105237",
-      "pelaaja": "Yu Jade",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 1,
-      "S": 1,
-      "P": 2,
-      "R": 0
-    },
-    {
       "player_id": "61858",
       "team_id": "105270",
       "pelaaja": "Asikainen Aamu",
@@ -3622,7 +3646,7 @@
       "pelaaja": "Koskinen Anna",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 5,
+      "O": 6,
       "M": 1,
       "S": 0,
       "P": 1,
@@ -3677,28 +3701,16 @@
       "R": 2
     },
     {
-      "player_id": "59759",
-      "team_id": "105172",
-      "pelaaja": "Orre Iisa",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 7,
-      "M": 0,
-      "S": 1,
-      "P": 1,
-      "R": 0
-    },
-    {
       "player_id": "63844",
       "team_id": "105172",
       "pelaaja": "Pashkova Kateryna Pashkova",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 8,
+      "O": 9,
       "M": 0,
       "S": 1,
       "P": 1,
-      "R": 4
+      "R": 8
     },
     {
       "player_id": "62962",
@@ -4182,18 +4194,6 @@
     },
     {
       "player_id": "62867",
-      "team_id": "105237",
-      "pelaaja": "Jokisalo Lydia",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "O": 8,
-      "M": 0,
-      "S": 0,
-      "P": 0,
-      "R": 4
-    },
-    {
-      "player_id": "62867",
       "team_id": "105270",
       "pelaaja": "Jokisalo Lydia",
       "sarja": "D_ES",
@@ -4402,7 +4402,7 @@
       "pelaaja": "Mäkelä Jenny",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 1,
+      "O": 2,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4546,7 +4546,7 @@
       "pelaaja": "Nyström Jasmin",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 6,
+      "O": 7,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -4582,7 +4582,7 @@
       "pelaaja": "Parviainen Jutta",
       "sarja": "D_ES",
       "alue": "ES",
-      "O": 6,
+      "O": 7,
       "M": 0,
       "S": 0,
       "P": 0,
@@ -5151,16 +5151,448 @@
   ],
   "matches": [
     {
-      "id": "581027",
-      "date": "2026-09-14",
-      "sarja": "D_ES",
-      "alue": "ES",
+      "id": "580962",
+      "date": "2026-09-19",
+      "sarja": "D_LS",
+      "alue": "LS",
       "status": "played",
       "verified": true
     },
     {
-      "id": "581029",
-      "date": "2026-09-16",
+      "id": "580963",
+      "date": "2026-10-04",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580964",
+      "date": "2026-09-19",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580965",
+      "date": "2026-09-15",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580966",
+      "date": "2026-09-20",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580967",
+      "date": "2026-09-26",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580968",
+      "date": "2026-09-22",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580969",
+      "date": "2026-09-23",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580970",
+      "date": "2026-09-25",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580971",
+      "date": "2026-09-22",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580972",
+      "date": "2026-09-28",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580973",
+      "date": "2026-10-04",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580974",
+      "date": "2026-09-18",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580975",
+      "date": "2026-10-04",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580976",
+      "date": "2026-10-06",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580977",
+      "date": "2026-10-10",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580978",
+      "date": "2026-10-10",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580979",
+      "date": "2026-10-10",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580980",
+      "date": "2026-10-10",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580981",
+      "date": "2026-10-10",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580982",
+      "date": "2026-11-01",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580983",
+      "date": "2026-10-31",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580984",
+      "date": "2026-10-30",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580985",
+      "date": "2026-10-31",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580986",
+      "date": "2026-10-30",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580987",
+      "date": "2026-11-07",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580988",
+      "date": "2026-11-07",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580989",
+      "date": "2026-11-03",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580990",
+      "date": "2026-11-02",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580991",
+      "date": "2026-11-07",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580992",
+      "date": "2026-11-15",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580993",
+      "date": "2026-11-14",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580994",
+      "date": "2026-11-14",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580995",
+      "date": "2026-11-09",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580996",
+      "date": "2026-11-15",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580997",
+      "date": "2026-11-21",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580998",
+      "date": "2026-12-12",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "580999",
+      "date": "2026-11-19",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581000",
+      "date": "2026-11-22",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581001",
+      "date": "2026-11-20",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581002",
+      "date": "2026-11-23",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581003",
+      "date": "2026-11-29",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581004",
+      "date": "2026-11-27",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581005",
+      "date": "2026-11-28",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581006",
+      "date": "2026-11-28",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581007",
+      "date": "2026-12-05",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581008",
+      "date": "2026-12-05",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581009",
+      "date": "2026-12-01",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581010",
+      "date": "2026-12-06",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581011",
+      "date": "2026-12-05",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581012",
+      "date": "2026-12-07",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581013",
+      "date": "2026-12-11",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581014",
+      "date": "2026-12-13",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581015",
+      "date": "2026-12-12",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581016",
+      "date": "2026-12-12",
+      "sarja": "D_LS",
+      "alue": "LS",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581025",
+      "date": "2026-09-19",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5175,16 +5607,8 @@
       "verified": true
     },
     {
-      "id": "581025",
-      "date": "2026-09-19",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581030",
-      "date": "2026-09-20",
+      "id": "581027",
+      "date": "2026-09-14",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5199,16 +5623,16 @@
       "verified": true
     },
     {
-      "id": "581032",
-      "date": "2026-09-23",
+      "id": "581029",
+      "date": "2026-09-16",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
       "verified": true
     },
     {
-      "id": "581076",
-      "date": "2026-09-26",
+      "id": "581030",
+      "date": "2026-09-20",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5223,16 +5647,8 @@
       "verified": true
     },
     {
-      "id": "581058",
-      "date": "2026-09-26",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581049",
-      "date": "2026-09-27",
+      "id": "581032",
+      "date": "2026-09-23",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5255,24 +5671,8 @@
       "verified": true
     },
     {
-      "id": "581048",
-      "date": "2026-09-28",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581047",
-      "date": "2026-09-30",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581045",
-      "date": "2026-10-04",
+      "id": "581035",
+      "date": "2026-10-10",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5287,16 +5687,16 @@
       "verified": true
     },
     {
-      "id": "581038",
-      "date": "2026-10-05",
+      "id": "581037",
+      "date": "2026-10-11",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
       "verified": true
     },
     {
-      "id": "581035",
-      "date": "2026-10-10",
+      "id": "581038",
+      "date": "2026-10-05",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5311,55 +5711,7 @@
       "verified": true
     },
     {
-      "id": "581037",
-      "date": "2026-10-11",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581077",
-      "date": "2026-10-25",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581046",
-      "date": "2026-10-25",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581072",
-      "date": "2026-10-25",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581063",
-      "date": "2026-10-31",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581074",
-      "date": "2026-11-01",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581042",
+      "id": "581040",
       "date": "2026-11-04",
       "sarja": "D_ES",
       "alue": "ES",
@@ -5367,7 +5719,15 @@
       "verified": true
     },
     {
-      "id": "581040",
+      "id": "581041",
+      "date": "2026-11-08",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581042",
       "date": "2026-11-04",
       "sarja": "D_ES",
       "alue": "ES",
@@ -5391,8 +5751,40 @@
       "verified": true
     },
     {
-      "id": "581041",
-      "date": "2026-11-08",
+      "id": "581045",
+      "date": "2026-10-04",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581046",
+      "date": "2026-10-25",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581047",
+      "date": "2026-09-30",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581048",
+      "date": "2026-09-28",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581049",
+      "date": "2026-09-27",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5423,6 +5815,30 @@
       "verified": true
     },
     {
+      "id": "581053",
+      "date": "2026-11-28",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581054",
+      "date": "2026-11-28",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581055",
+      "date": "2026-11-22",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
       "id": "581056",
       "date": "2026-11-16",
       "sarja": "D_ES",
@@ -5439,16 +5855,16 @@
       "verified": true
     },
     {
-      "id": "581059",
-      "date": "2026-11-21",
+      "id": "581058",
+      "date": "2026-09-26",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
       "verified": true
     },
     {
-      "id": "581055",
-      "date": "2026-11-22",
+      "id": "581059",
+      "date": "2026-11-21",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5463,16 +5879,8 @@
       "verified": true
     },
     {
-      "id": "581054",
-      "date": "2026-11-28",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581053",
-      "date": "2026-11-28",
+      "id": "581061",
+      "date": "2026-11-29",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5487,15 +5895,15 @@
       "verified": true
     },
     {
-      "id": "581064",
-      "date": "2026-11-29",
+      "id": "581063",
+      "date": "2026-10-31",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
       "verified": true
     },
     {
-      "id": "581061",
+      "id": "581064",
       "date": "2026-11-29",
       "sarja": "D_ES",
       "alue": "ES",
@@ -5505,14 +5913,6 @@
     {
       "id": "581065",
       "date": "2026-11-30",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581068",
-      "date": "2026-12-05",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5535,24 +5935,16 @@
       "verified": true
     },
     {
+      "id": "581068",
+      "date": "2026-12-05",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
       "id": "581069",
       "date": "2026-12-06",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581071",
-      "date": "2026-12-06",
-      "sarja": "D_ES",
-      "alue": "ES",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581073",
-      "date": "2026-12-09",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5567,8 +5959,56 @@
       "verified": true
     },
     {
-      "id": "581079",
-      "date": "2026-12-14",
+      "id": "581071",
+      "date": "2026-12-06",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581072",
+      "date": "2026-10-25",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581073",
+      "date": "2026-12-09",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581074",
+      "date": "2026-11-01",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581075",
+      "date": "2026-12-20",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581076",
+      "date": "2026-09-26",
+      "sarja": "D_ES",
+      "alue": "ES",
+      "status": "played",
+      "verified": true
+    },
+    {
+      "id": "581077",
+      "date": "2026-10-25",
       "sarja": "D_ES",
       "alue": "ES",
       "status": "played",
@@ -5579,454 +6019,14 @@
       "date": "2026-12-19",
       "sarja": "D_ES",
       "alue": "ES",
-      "status": "fixture",
-      "verified": false
+      "status": "played",
+      "verified": true
     },
     {
-      "id": "581075",
-      "date": "2026-12-20",
+      "id": "581079",
+      "date": "2026-12-14",
       "sarja": "D_ES",
       "alue": "ES",
-      "status": "fixture",
-      "verified": false
-    },
-    {
-      "id": "580965",
-      "date": "2026-09-15",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580974",
-      "date": "2026-09-18",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580964",
-      "date": "2026-09-19",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580962",
-      "date": "2026-09-19",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580966",
-      "date": "2026-09-20",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580968",
-      "date": "2026-09-22",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580971",
-      "date": "2026-09-22",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580969",
-      "date": "2026-09-23",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580970",
-      "date": "2026-09-25",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580967",
-      "date": "2026-09-26",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580972",
-      "date": "2026-09-28",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580975",
-      "date": "2026-10-04",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580973",
-      "date": "2026-10-04",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580963",
-      "date": "2026-10-04",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580976",
-      "date": "2026-10-06",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580977",
-      "date": "2026-10-10",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580981",
-      "date": "2026-10-10",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580978",
-      "date": "2026-10-10",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580980",
-      "date": "2026-10-10",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580979",
-      "date": "2026-10-10",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580986",
-      "date": "2026-10-30",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580984",
-      "date": "2026-10-30",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580985",
-      "date": "2026-10-31",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580983",
-      "date": "2026-10-31",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580982",
-      "date": "2026-11-01",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580990",
-      "date": "2026-11-02",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580989",
-      "date": "2026-11-03",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580988",
-      "date": "2026-11-07",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580991",
-      "date": "2026-11-07",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580987",
-      "date": "2026-11-07",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580995",
-      "date": "2026-11-09",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580993",
-      "date": "2026-11-14",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580994",
-      "date": "2026-11-14",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580992",
-      "date": "2026-11-15",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580996",
-      "date": "2026-11-15",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580999",
-      "date": "2026-11-19",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581001",
-      "date": "2026-11-20",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580997",
-      "date": "2026-11-21",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581000",
-      "date": "2026-11-22",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581002",
-      "date": "2026-11-23",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581004",
-      "date": "2026-11-27",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581006",
-      "date": "2026-11-28",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581005",
-      "date": "2026-11-28",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581003",
-      "date": "2026-11-29",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581009",
-      "date": "2026-12-01",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581008",
-      "date": "2026-12-05",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581011",
-      "date": "2026-12-05",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581007",
-      "date": "2026-12-05",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581010",
-      "date": "2026-12-06",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581012",
-      "date": "2026-12-07",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581013",
-      "date": "2026-12-11",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581015",
-      "date": "2026-12-12",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "580998",
-      "date": "2026-12-12",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581016",
-      "date": "2026-12-12",
-      "sarja": "D_LS",
-      "alue": "LS",
-      "status": "played",
-      "verified": true
-    },
-    {
-      "id": "581014",
-      "date": "2026-12-13",
-      "sarja": "D_LS",
-      "alue": "LS",
       "status": "played",
       "verified": true
     }
@@ -6059,12 +6059,11 @@
     }
   ],
   "warnings": [
-    "Pelaajatilastot kattavat 108/108 tiedostossa lueteltua ottelua. Puuttuvat ottelut: ",
-    "Koko Suomen sarjakattavuus ei ole varmennettu. Osittaisia tilastoja ei saa tulkita täydelliseksi pistepörssiksi."
+    "D_ES- ja D_LS-ottelut käsitelty; muiden alueiden kattavuutta ei ole varmennettu."
   ],
   "coverage": {
-    "accepted": 108,
-    "expected": 108,
+    "accepted": 110,
+    "expected": 110,
     "missing_ids": []
   }
 }

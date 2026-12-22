@@ -1,0 +1,30 @@
+name: SV-diagnostiikka v2
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Asenna Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Testaa skeeman tarkastus
+        run: python -m unittest discover -s tests -p 'test_sv_diagnostiikka_v2.py' -v
+      - name: Tutki kahden ottelun kokoonpanokentät
+        run: python sv_diagnostiikka_v2.py
+      - name: Tallenna vain puhdistettu raportti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sv-diagnostiikka-v2-raportti
+          path: sv_diagnostiikka_v2_raportti.json
+          if-no-files-found: warn
+          retention-days: 7

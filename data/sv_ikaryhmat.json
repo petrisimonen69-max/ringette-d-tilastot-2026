@@ -1,0 +1,133 @@
+{
+  "tila": "ok",
+  "minimiryhma": 15,
+  "yhteenveto": [
+    {
+      "taso": "alue",
+      "syntymavuosi": 2013,
+      "pelaajia": 88,
+      "ottelumerkintoja": 586,
+      "maalit": 592,
+      "syotot": 514,
+      "pisteet": 1106,
+      "alue": "ES"
+    },
+    {
+      "taso": "alue",
+      "syntymavuosi": 2014,
+      "pelaajia": 85,
+      "ottelumerkintoja": 618,
+      "maalit": 243,
+      "syotot": 257,
+      "pisteet": 500,
+      "alue": "ES"
+    },
+    {
+      "taso": "alue",
+      "syntymavuosi": 2015,
+      "pelaajia": 29,
+      "ottelumerkintoja": 174,
+      "maalit": 45,
+      "syotot": 56,
+      "pisteet": 101,
+      "alue": "ES"
+    },
+    {
+      "taso": "alue",
+      "syntymavuosi": 2013,
+      "pelaajia": 82,
+      "ottelumerkintoja": 548,
+      "maalit": 429,
+      "syotot": 340,
+      "pisteet": 769,
+      "alue": "LS"
+    },
+    {
+      "taso": "alue",
+      "syntymavuosi": 2014,
+      "pelaajia": 59,
+      "ottelumerkintoja": 482,
+      "maalit": 270,
+      "syotot": 290,
+      "pisteet": 560,
+      "alue": "LS"
+    },
+    {
+      "taso": "alue",
+      "syntymavuosi": 2015,
+      "pelaajia": 37,
+      "ottelumerkintoja": 283,
+      "maalit": 73,
+      "syotot": 85,
+      "pisteet": 158,
+      "alue": "LS"
+    },
+    {
+      "taso": "ika",
+      "syntymavuosi": 2012,
+      "pelaajia": 15,
+      "ottelumerkintoja": 117,
+      "maalit": 55,
+      "syotot": 51,
+      "pisteet": 106
+    },
+    {
+      "taso": "ika",
+      "syntymavuosi": 2013,
+      "pelaajia": 170,
+      "ottelumerkintoja": 1134,
+      "maalit": 1021,
+      "syotot": 854,
+      "pisteet": 1875
+    },
+    {
+      "taso": "ika",
+      "syntymavuosi": 2014,
+      "pelaajia": 144,
+      "ottelumerkintoja": 1100,
+      "maalit": 513,
+      "syotot": 547,
+      "pisteet": 1060
+    },
+    {
+      "taso": "ika",
+      "syntymavuosi": 2015,
+      "pelaajia": 66,
+      "ottelumerkintoja": 457,
+      "maalit": 118,
+      "syotot": 141,
+      "pisteet": 259
+    },
+    {
+      "taso": "joukkue",
+      "syntymavuosi": 2013,
+      "pelaajia": 20,
+      "ottelumerkintoja": 101,
+      "maalit": 151,
+      "syotot": 165,
+      "pisteet": 316,
+      "joukkue": "Kiekko-Espoo D13 Keltaiset"
+    },
+    {
+      "taso": "joukkue",
+      "syntymavuosi": 2013,
+      "pelaajia": 19,
+      "ottelumerkintoja": 101,
+      "maalit": 145,
+      "syotot": 135,
+      "pisteet": 280,
+      "joukkue": "Kiekko-Espoo D13 Siniset"
+    },
+    {
+      "taso": "joukkue",
+      "syntymavuosi": 2015,
+      "pelaajia": 15,
+      "ottelumerkintoja": 126,
+      "maalit": 15,
+      "syotot": 15,
+      "pisteet": 30,
+      "joukkue": "FoPS Valkoinen"
+    }
+  ],
+  "huomautus": "Vain vähintään 15 pelaajan ryhmät. Pelaajakohtaisia tietoja ei julkaista."
+}

@@ -6,6 +6,7 @@
 <section class="panel"><div class="bar"><button id="teams" class="active">Joukkueet</button><button id="players">Pelaajat</button><button id="matches">Ottelut</button><button id="csv">Vie CSV</button><button id="reload">Lataa uudelleen</button></div>
 <div class="filters"><label>Haku<input id="search" type="search" placeholder="Pelaaja tai joukkue"></label><label>Alue<select id="region"><option value="">Kaikki</option></select></label><label>Sarja<select id="series"><option value="">Kaikki</option></select></label><label>Joukkue<select id="team"><option value="">Kaikki</option></select></label><label>Vähintään otteluita<input id="minGames" type="number" min="0" value="0"></label><label>Vähintään pisteitä<input id="minPoints" type="number" min="0" value="0"></label><label>Alkaen<input id="from" type="date" value="2026-08-01"></label><label>Päättyen<input id="to" type="date" value="2026-12-31"></label></div>
 <p id="shown" aria-live="polite"></p><div class="scroll"><table><thead id="head"></thead><tbody id="body"></tbody></table></div></section>
+<section class="panel"><h2>Syntymävuosiryhmät</h2><p><a href="ika.html">Avaa ikäluokkavertailu ja CSV-vienti</a> (vain riittävän suuret ryhmät).</p></section>
 <section class="panel"><h2>Tietojen laatu</h2><p>Pelaajatilastot voivat olla osittaisia. Päivämääräsuodatus koskee vain ottelunäkymää, koska sarjataulukoissa ei ole ottelukohtaisia päivämääriä.</p><a href="data/keruuraportti.json">Avaa tekninen keruuraportti</a></section></main>
 <script>
 (()=>{'use strict';

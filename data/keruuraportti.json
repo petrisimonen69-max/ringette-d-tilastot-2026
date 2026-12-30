@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:14:18.892575+00:00",
+  "updated": "2026-12-30T06:59:29.242258+00:00",
   "discovery_ok": {
     "D_ES": true,
     "D_LS": true
@@ -8,13 +8,19 @@
     "D_ES": 55,
     "D_LS": 55
   },
-  "rejected": {},
-  "published": true,
+  "rejected": {
+    "581076": "no_getMatch_response",
+    "581077": "no_getMatch_response"
+  },
+  "published": false,
   "scope": [
     "D_ES",
     "D_LS"
   ],
-  "missing_ids": [],
-  "accepted_count": 110,
+  "missing_ids": [
+    "581076",
+    "581077"
+  ],
+  "accepted_count": 108,
   "catalog_count": 110
 }

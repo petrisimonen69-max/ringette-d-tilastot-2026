@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:59:29.242258+00:00",
+  "updated": "2026-12-31T07:02:00.284688+00:00",
   "discovery_ok": {
     "D_ES": true,
     "D_LS": true
@@ -9,8 +9,7 @@
     "D_LS": 55
   },
   "rejected": {
-    "581076": "no_getMatch_response",
-    "581077": "no_getMatch_response"
+    "581052": "no_getMatch_response"
   },
   "published": false,
   "scope": [
@@ -18,9 +17,8 @@
     "D_LS"
   ],
   "missing_ids": [
-    "581076",
-    "581077"
+    "581052"
   ],
-  "accepted_count": 108,
+  "accepted_count": 109,
   "catalog_count": 110
 }
